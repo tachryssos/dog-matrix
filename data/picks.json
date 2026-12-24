@@ -1692,5 +1692,355 @@
   "license": "CC BY-SA 2.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
   "source": "https://www.flickr.com/photos/22251936@N00/25825472875"
+ },
+ {
+  "key": "e848ea35-37e2-4562-a64f-fbb7be89b607",
+  "pair": "Akita x Siberian Husky",
+  "file": "data/reviewthumbs/e848ea35-37e2-4562-a64f-fbb7be89b607.jpg",
+  "focus": [
+   0.6,
+   0.5,
+   1.8
+  ],
+  "artist": "April Shuyler",
+  "license": "CC BY-NC 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc/2.0/",
+  "source": "https://www.flickr.com/photos/59871857@N07/8396767459"
+ },
+ {
+  "key": "543e8c7b-cda3-4e53-8fc8-0f7a7b525067",
+  "pair": "Australian Shepherd x Pembroke Welsh Corgi",
+  "file": "data/reviewthumbs/543e8c7b-cda3-4e53-8fc8-0f7a7b525067.jpg",
+  "focus": [
+   0.5,
+   0.2,
+   1
+  ],
+  "artist": "Dimmerswitch",
+  "license": "CC BY-NC-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+  "source": "https://www.flickr.com/photos/30974104@N00/3847155676"
+ },
+ {
+  "key": "e85b2584-eaa5-45ae-87d9-e59d6ed0a918",
+  "pair": "Australian Shepherd x Rhodesian Ridgeback",
+  "file": "data/reviewthumbs/e85b2584-eaa5-45ae-87d9-e59d6ed0a918.jpg",
+  "focus": [
+   0.2,
+   0.5,
+   1
+  ],
+  "artist": "Pannlann",
+  "license": "CC BY-NC-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+  "source": "https://www.flickr.com/photos/63123287@N08/30095455215"
+ },
+ {
+  "key": "e9b86195-3a12-46cc-b21e-977db98373b6",
+  "pair": "Australian Shepherd x Siberian Husky",
+  "file": "data/reviewthumbs/e9b86195-3a12-46cc-b21e-977db98373b6.jpg",
+  "focus": [
+   0.4,
+   0.5,
+   1
+  ],
+  "artist": "arrowplane",
+  "license": "CC BY-NC 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc/2.0/",
+  "source": "https://www.flickr.com/photos/55644287@N08/5865268794"
+ },
+ {
+  "key": "98762d7c-3fd9-48f7-b548-e779798528c4",
+  "pair": "Australian Shepherd x Siberian Husky",
+  "file": "data/reviewthumbs/98762d7c-3fd9-48f7-b548-e779798528c4.jpg",
+  "focus": [
+   0.5,
+   0.4,
+   1
+  ],
+  "artist": "arrowplane",
+  "license": "CC BY-NC 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc/2.0/",
+  "source": "https://www.flickr.com/photos/55644287@N08/5865319564"
+ },
+ {
+  "key": "b09fefe9-3029-4ac6-ba24-992f9854910c",
+  "pair": "Beagle x Cocker Spaniel",
+  "file": "data/reviewthumbs/b09fefe9-3029-4ac6-ba24-992f9854910c.jpg",
+  "focus": [
+   0.3,
+   0.5,
+   1
+  ],
+  "artist": "Tcr25",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/w/index.php?curid=149062493"
+ },
+ {
+  "key": "28c28048-d846-4dd4-8b3e-b6865b0b88dd",
+  "pair": "Beagle x Poodle",
+  "file": "data/reviewthumbs/28c28048-d846-4dd4-8b3e-b6865b0b88dd.jpg",
+  "focus": [
+   0.5,
+   0.4,
+   1
+  ],
+  "artist": "takaki",
+  "license": "CC BY-NC 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc/2.0/",
+  "source": "https://www.flickr.com/photos/65844454@N00/16229708177"
+ },
+ {
+  "key": "30b50688-051a-492d-9123-f87cc8e2d1fb",
+  "pair": "Boston Terrier x French Bulldog",
+  "file": "data/reviewthumbs/30b50688-051a-492d-9123-f87cc8e2d1fb.jpg",
+  "focus": [
+   0.5,
+   0.4,
+   1
+  ],
+  "artist": "PoshMoggy",
+  "license": "CC BY-NC 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc/2.0/",
+  "source": "https://www.flickr.com/photos/96475889@N00/15556766014"
+ },
+ {
+  "key": "d5aed72d-bab2-45d4-9a12-ce76aab0e0ff",
+  "pair": "Cavalier King Charles Spaniel x Labrador Retriever",
+  "file": "data/reviewthumbs/d5aed72d-bab2-45d4-9a12-ce76aab0e0ff.jpg",
+  "focus": [
+   0.4,
+   0.2,
+   1.6
+  ],
+  "artist": "Claire_Watson",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/59725032@N08/5558398578"
+ },
+ {
+  "key": "728590a9-d18a-4c87-8339-10fe6889bded",
+  "pair": "Cavalier King Charles Spaniel x Whippet",
+  "file": "data/reviewthumbs/728590a9-d18a-4c87-8339-10fe6889bded.jpg",
+  "focus": [
+   0.4,
+   0.5,
+   1
+  ],
+  "artist": "Amanda Laurén",
+  "license": "CC BY-NC-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+  "source": "https://www.flickr.com/photos/28079292@N03/10495296755"
+ },
+ {
+  "key": "b8dde9d1-90fd-4faa-a5a1-908c9f9b0f3d",
+  "pair": "Chihuahua x Maltese",
+  "file": "data/reviewthumbs/b8dde9d1-90fd-4faa-a5a1-908c9f9b0f3d.jpg",
+  "focus": [
+   0.4,
+   0.5,
+   1
+  ],
+  "artist": "Hemlit",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/90245440@N04/8213455188"
+ },
+ {
+  "key": "d92dfce5-9908-44e5-981a-9c5bac45d585",
+  "pair": "Chihuahua x Pembroke Welsh Corgi",
+  "file": "data/reviewthumbs/d92dfce5-9908-44e5-981a-9c5bac45d585.jpg",
+  "focus": [
+   0.5,
+   0.5,
+   1
+  ],
+  "artist": "wsilver",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/24949967@N08/9744010884"
+ },
+ {
+  "key": "0293957c-bf0e-4365-820f-e713180998aa",
+  "pair": "Chihuahua x Shih Tzu",
+  "file": "data/reviewthumbs/0293957c-bf0e-4365-820f-e713180998aa.jpg",
+  "focus": [
+   0.4,
+   0.5,
+   1
+  ],
+  "artist": "@iamsdawson",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/77217568@N03/32456390852"
+ },
+ {
+  "key": "44367087-fb17-462d-afce-2badf90b9771",
+  "pair": "Chow Chow x Siberian Husky",
+  "file": "data/reviewthumbs/44367087-fb17-462d-afce-2badf90b9771.jpg",
+  "focus": [
+   0.5,
+   0.2,
+   1
+  ],
+  "artist": "thatmelgirl",
+  "license": "CC BY-NC-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+  "source": "https://www.flickr.com/photos/58040408@N03/6945979577"
+ },
+ {
+  "key": "dd294aea-9f3f-499d-a407-0f0fe46c4101",
+  "pair": "Chow Chow x Siberian Husky",
+  "file": "data/reviewthumbs/dd294aea-9f3f-499d-a407-0f0fe46c4101.jpg",
+  "focus": [
+   0.5,
+   0.4,
+   1
+  ],
+  "artist": "ezra-goldschlager",
+  "license": "CC BY-NC-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+  "source": "https://www.flickr.com/photos/23724093@N05/2293011104"
+ },
+ {
+  "key": "7ed2ceb2-efe2-4203-bc58-6c641ea84b7c",
+  "pair": "Collie x Labrador Retriever",
+  "file": "data/reviewthumbs/7ed2ceb2-efe2-4203-bc58-6c641ea84b7c.jpg",
+  "focus": [
+   0.4,
+   0.5,
+   1
+  ],
+  "artist": "smerikal",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "source": "https://www.flickr.com/photos/60256070@N05/6358979281"
+ },
+ {
+  "key": "8cab8c8c-0cf5-4802-8826-2fb2068bca3e",
+  "pair": "Collie x Labrador Retriever",
+  "file": "data/reviewthumbs/8cab8c8c-0cf5-4802-8826-2fb2068bca3e.jpg",
+  "focus": [
+   0.6,
+   0.5,
+   1
+  ],
+  "artist": "*tamara*",
+  "license": "CC BY-NC 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc/2.0/",
+  "source": "https://www.flickr.com/photos/23471612@N00/26261344923"
+ },
+ {
+  "key": "4511365d-e257-4b3a-a761-4dc3bcd2eed3",
+  "pair": "Collie x Siberian Husky",
+  "file": "data/reviewthumbs/4511365d-e257-4b3a-a761-4dc3bcd2eed3.jpg",
+  "focus": [
+   0.5,
+   0.2,
+   1
+  ],
+  "artist": "RobertFrancis",
+  "license": "CC BY-NC-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+  "source": "https://www.flickr.com/photos/57001982@N00/626395522"
+ },
+ {
+  "key": "da3e9f70-2405-43cd-9f03-6a0ca7b9365e",
+  "pair": "Labrador Retriever x Newfoundland",
+  "file": "data/reviewthumbs/da3e9f70-2405-43cd-9f03-6a0ca7b9365e.jpg",
+  "focus": [
+   0.5,
+   0.2,
+   1
+  ],
+  "artist": "FrejaPumpe",
+  "license": "CC BY-NC-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+  "source": "https://www.flickr.com/photos/104654026@N07/14176870682"
+ },
+ {
+  "key": "012ba232-92c8-4033-8bf1-27e633c712e4",
+  "pair": "Miniature Schnauzer x Yorkshire Terrier",
+  "file": "data/reviewthumbs/012ba232-92c8-4033-8bf1-27e633c712e4.jpg",
+  "focus": [
+   0.5,
+   0.4,
+   1
+  ],
+  "artist": "abstrakone",
+  "license": "CC BY-NC-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+  "source": "https://www.flickr.com/photos/48889068621@N01/7291057174"
+ },
+ {
+  "key": "7d03435d-3892-4d59-8923-b5f1241822fb",
+  "pair": "Miniature Schnauzer x Yorkshire Terrier",
+  "file": "data/reviewthumbs/7d03435d-3892-4d59-8923-b5f1241822fb.jpg",
+  "focus": [
+   0.5,
+   0.4,
+   1
+  ],
+  "artist": "abstrakone",
+  "license": "CC BY-NC-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+  "source": "https://www.flickr.com/photos/48889068621@N01/7761222734"
+ },
+ {
+  "key": "ba2359e8-2171-4924-af2f-f4208b831016",
+  "pair": "Pembroke Welsh Corgi x Pit Bull",
+  "file": "data/reviewthumbs/ba2359e8-2171-4924-af2f-f4208b831016.jpg",
+  "focus": [
+   0.8,
+   0.5,
+   1
+  ],
+  "artist": "Usually Melancholy",
+  "license": "CC BY-NC-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+  "source": "https://www.flickr.com/photos/51096867@N03/8672331165"
+ },
+ {
+  "key": "7ae6f2e4-04f1-4304-816e-a3f010654d1c",
+  "pair": "Pembroke Welsh Corgi x Shiba Inu",
+  "file": "data/reviewthumbs/7ae6f2e4-04f1-4304-816e-a3f010654d1c.jpg",
+  "focus": [
+   0.2,
+   0.5,
+   1
+  ],
+  "artist": "zenhikers",
+  "license": "CC BY-NC-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+  "source": "https://www.flickr.com/photos/57918868@N00/4784204070"
+ },
+ {
+  "key": "3a4946be-eaa1-4893-abe9-6ef045a80601",
+  "pair": "Pembroke Welsh Corgi x Siberian Husky",
+  "file": "data/reviewthumbs/3a4946be-eaa1-4893-abe9-6ef045a80601.jpg",
+  "focus": [
+   0.5,
+   0.5,
+   1
+  ],
+  "artist": "TechnoloGuy",
+  "license": "CC BY-NC 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc/2.0/",
+  "source": "https://www.flickr.com/photos/49242210@N03/5774614653"
+ },
+ {
+  "key": "845cb2d2-6b2c-4dc2-bfdc-d259de7ed059",
+  "pair": "Rhodesian Ridgeback x Whippet",
+  "file": "data/reviewthumbs/845cb2d2-6b2c-4dc2-bfdc-d259de7ed059.jpg",
+  "focus": [
+   0.5,
+   0.4,
+   1
+  ],
+  "artist": "Jaydot",
+  "license": "CC BY-NC-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+  "source": "https://www.flickr.com/photos/26373136@N00/4125336448"
  }
 ]
