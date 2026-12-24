@@ -6,7 +6,6 @@ import type { Credit, GridData } from "./types";
 const T = 160; // atlas tile size
 const COLS = 16; // atlas columns
 const MAX = 220;
-const CAPTION = 64; // smallest tile that fits a breed name
 
 // Row or column -1 is the frozen breed header, like row 1 / column A in a spreadsheet.
 type Cell = { r: number; c: number };
@@ -49,7 +48,12 @@ export default function Grid({ data }: { data: GridData }) {
   const [status, setStatus] = useState<"loading" | "ready" | "error">("loading");
   const [open, setOpen] = useState<Cell | null>(null);
 
-  const box = () => ({ w: canvas.current!.clientWidth, h: canvas.current!.clientHeight });
+  // left/top: space for breed names; w/h: what's left for the matrix. All other coordinates are relative to the matrix area.
+  const box = () => {
+    const el = canvas.current!, small = el.clientWidth < 640;
+    const left = small ? 92 : 206, top = small ? 92 : 150;
+    return { left, top, small, w: el.clientWidth - left, h: el.clientHeight - top };
+  };
   const minZoom = useCallback(() => {
     const b = box();
     return Math.max(2, Math.min(b.w, b.h) / (N + 1));
@@ -66,11 +70,12 @@ export default function Grid({ data }: { data: GridData }) {
   const draw = useCallback(() => {
     const el = canvas.current, a = art.current;
     if (!el || !a) return;
-    const { w, h } = box();
+    const { w, h, left, top, small } = box();
+    const W = w + left, H = h + top;
     const dpr = Math.min(window.devicePixelRatio || 1, 2);
-    if (el.width !== Math.round(w * dpr) || el.height !== Math.round(h * dpr)) {
-      el.width = Math.round(w * dpr);
-      el.height = Math.round(h * dpr);
+    if (el.width !== Math.round(W * dpr) || el.height !== Math.round(H * dpr)) {
+      el.width = Math.round(W * dpr);
+      el.height = Math.round(H * dpr);
     }
     const g = el.getContext("2d")!;
     const { x, y, z } = view.current;
@@ -79,7 +84,12 @@ export default function Grid({ data }: { data: GridData }) {
     g.setTransform(dpr, 0, 0, dpr, 0, 0);
     g.imageSmoothingQuality = "high";
     g.fillStyle = "#0d0e10";
-    g.fillRect(0, 0, w, h);
+    g.fillRect(0, 0, W, H);
+    g.save();
+    g.translate(left, top);
+    g.beginPath();
+    g.rect(0, 0, w, h);
+    g.clip();
     // snap edges to device pixels so neighbouring tiles never show seams
     const px = (n: number) => Math.round(n * dpr) / dpr;
     const put = (img: CanvasImageSource, i: number, X: number, Y: number) => {
@@ -110,59 +120,52 @@ export default function Grid({ data }: { data: GridData }) {
     g.fillStyle = "#0d0e10";
     g.fillRect(0, hy, w, z + edge);
     g.fillRect(hx, 0, z + edge, h);
-    const family = getComputedStyle(el).fontFamily;
-    const captioned = z >= CAPTION;
-    const caption = (i: number, X: number, Y: number) => {
-      const fs = Math.max(11, Math.min(17, z * 0.11)), lh = fs * 1.15, max = z - 10;
-      g.font = `600 ${fs}px ${family}`;
-      const lines: string[] = [];
-      for (const word of breeds[i].name.split(" ")) {
-        const joined = lines.length ? `${lines[lines.length - 1]} ${word}` : word;
-        if (lines.length && g.measureText(joined).width <= max) lines[lines.length - 1] = joined;
-        else lines.push(word);
-      }
-      const H = lines.length * lh + 8;
-      g.fillStyle = "#0d0e10c7";
-      g.fillRect(px(X), px(Y + z - H), px(X + z) - px(X), px(Y + z) - px(Y + z - H));
-      g.fillStyle = "#fff";
-      g.textAlign = "center";
-      g.textBaseline = "middle";
-      lines.forEach((s, n) => g.fillText(s, X + z / 2, Y + z - H + 4 + lh * (n + 0.5), max));
-    };
-    for (let c = c0; c < c1; c++) {
-      put(a.breeds, c, (c + 1) * z - x, hy);
-      if (captioned) caption(c, (c + 1) * z - x, hy);
-    }
+    for (let c = c0; c < c1; c++) put(a.breeds, c, (c + 1) * z - x, hy);
     if (hv && hv.c >= 0) ring((hv.c + 1) * z - x, hy);
     g.fillStyle = "#0d0e10";
     g.fillRect(hx, hy + z, z + edge, h);
-    for (let r = r0; r < r1; r++)
-      if ((r + 2) * z - y > hy + z) {
-        put(a.breeds, r, hx, (r + 1) * z - y);
-        if (captioned) caption(r, hx, (r + 1) * z - y);
-      }
+    for (let r = r0; r < r1; r++) if ((r + 2) * z - y > hy + z) put(a.breeds, r, hx, (r + 1) * z - y);
     if (hv && hv.r >= 0) ring(hx, (hv.r + 1) * z - y);
     g.fillStyle = "#0d0e10";
     g.fillRect(hx, hy, z + edge, z + edge);
+    g.restore();
 
-    // too small for captions: name just the breeds being pointed at, beside their photos
-    if (!captioned && hv) {
-      const tag = (i: number, X: number, Y: number, middle: boolean) => {
-        g.font = `600 14px ${family}`;
-        const W = g.measureText(breeds[i].name).width + 16;
-        const l = Math.max(4, Math.min(w - W - 4, middle ? X - W / 2 : X)), t = Math.max(4, Math.min(h - 30, Y));
-        g.fillStyle = "#fff";
-        g.beginPath();
-        g.roundRect(l, t, W, 26, 5);
-        g.fill();
-        g.fillStyle = "#0d0e10";
-        g.textAlign = "left";
-        g.textBaseline = "middle";
-        g.fillText(breeds[i].name, l + 8, t + 14);
-      };
-      if (hv.c >= 0) tag(hv.c, (hv.c + 1.5) * z - x, hy + z + edge + 4, true);
-      if (hv.r >= 0) tag(hv.r, hx + z + edge + 4, (hv.r + 1.5) * z - y - 13, false);
+    // breed names in their own space along both edges; when tiles are too small, only the ones pointed at
+    const fs = small ? 11 : 13, family = getComputedStyle(el).fontFamily, every = z >= fs + 4;
+    g.textBaseline = "middle";
+    const name = (i: number, max: number, on: boolean) => {
+      g.font = `${on ? 700 : 500} ${fs}px ${family}`;
+      g.fillStyle = on ? "#fff" : "#d5d8dc";
+      let s = breeds[i].name;
+      if (g.measureText(s).width <= max) return s;
+      while (s.length > 1 && g.measureText(s + "…").width > max) s = s.slice(0, -1);
+      return s.trimEnd() + "…";
+    };
+    g.save();
+    g.beginPath();
+    g.rect(0, top + hy + z, left + hx, h);
+    g.clip();
+    g.textAlign = "right";
+    for (let r = r0; r < r1; r++) {
+      const on = hv?.r === r;
+      if (every || on) g.fillText(name(r, left - 18, on), left + hx - 9, top + (r + 1.5) * z - y);
     }
+    g.restore();
+    g.save();
+    g.beginPath();
+    g.rect(left + hx + z, 0, w, top + hy);
+    g.clip();
+    g.textAlign = "left";
+    for (let c = c0; c < c1; c++) {
+      const on = hv?.c === c;
+      if (!every && !on) continue;
+      g.save();
+      g.translate(left + (c + 1.5) * z - x, top + hy - 9);
+      g.rotate(-Math.PI / 2);
+      g.fillText(name(c, top - 18, on), 0, 0);
+      g.restore();
+    }
+    g.restore();
   }, [N, breeds, byCell]);
 
   const redraw = useCallback(() => {
@@ -194,7 +197,7 @@ export default function Grid({ data }: { data: GridData }) {
         if (!live) return;
         art.current = { breeds: b, mixes: m };
         setStatus("ready");
-        if (box().w < 640) view.current.z = 84;
+        if (box().small) view.current.z = 72;
         clamp();
         redraw();
         const at = decodeURIComponent(location.hash.slice(1)).split("+").map((s) => breeds.findIndex((x) => x.slug === s));
@@ -217,7 +220,8 @@ export default function Grid({ data }: { data: GridData }) {
     let moved = 0;
     const at = (e: MouseEvent) => {
       const b = el.getBoundingClientRect();
-      return { x: e.clientX - b.left, y: e.clientY - b.top };
+      const { left, top } = box();
+      return { x: e.clientX - b.left - left, y: e.clientY - b.top - top };
     };
     const cellAt = (p: { x: number; y: number }): Cell | null => {
       const { x, y, z } = view.current;
