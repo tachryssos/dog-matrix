@@ -104,7 +104,8 @@ export default function Grid({ data }: { data: GridData }) {
     for (let r = r0; r < r1; r++)
       for (let c = c0; c < c1; c++) {
         const X = (c + 1) * z - x, Y = (r + 1) * z - y, m = byCell.get(r * N + c);
-        if (m !== undefined) put(a.mixes, m, X, Y);
+        if (r === c) put(a.breeds, r, X, Y); // a breed crossed with itself is just that breed
+        else if (m !== undefined) put(a.mixes, m, X, Y);
         else if (gap) g.fillRect(px(X) + gap, px(Y) + gap, z - gap, z - gap);
       }
     const hv = hover.current;

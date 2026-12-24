@@ -1,0 +1,55 @@
+"""Exact-phrase searches for empty squares. Openverse also searches photo descriptions, which it does not return.
+Step 1: does any photo mention both breeds?  Step 2: does one say 'A B mix', 'A x B' or 'A cross B'? Resumable."""
+import json,os,sys,time,itertools,threading,urllib.parse,urllib.request,urllib.error
+from concurrent.futures import ThreadPoolExecutor
+from ov import token
+from aliases import ALIAS
+OUT="data/openverse_phrases.json";LOG="data/openverse_phrase_queries.json"
+raw=json.load(open(OUT)) if os.path.exists(OUT) else {};log=json.load(open(LOG)) if os.path.exists(LOG) else {}
+SKIP={"boxer dog","newfoundland dog","papillon dog","aussie","daschund","acd","weiner dog","wiener dog","ckcs","labs","rotti","dobermann","sharpei","shar-pei","shih-tzu","shihtzu","pit bull terrier","pibble","apbt","english pointer","english mastiff","bernese mountain dog","queensland heeler","aussie shepherd","eskimo dog","pembroke","welsh corgi","rough collie","smooth collie","siberian husky","miniature schnauzer","jack russel","shetland sheepdog","german shepard","alsatian","king charles spaniel","miniature pinscher","minpin","rhodesian","iggy","jrt","dobie","pekinese","daschund","red heeler","blue heeler","american eskimo","yorkshire terrier","staffordshire bull terrier"}
+names=lambda b:([a for a in ALIAS[b] if a not in SKIP] or ALIAS[b])[:3]
+S=json.load(open("data/shortlist.json"));g=json.load(open("web/data/grid.json"));N=[b["name"] for b in g["breeds"]]
+have={" x ".join(sorted((N[r],N[q]))) for r,q,_ in g["cells"]}|{p["pair"] for p in json.load(open("data/picks.json"))}|{r["pair"] for r in json.load(open("data/mix_candidates.json"))}
+T0=time.time();CAP=float(sys.argv[1]) if len(sys.argv)>1 else 50
+H={"Authorization":"Bearer "+token(),"User-Agent":"dog-mix-grid/0.1"};L=threading.Lock();nxt=[0.0];stop=[None]
+def ask(q,pair,ev):
+    if q in log: return log[q]
+    for k in range(4):
+        with L: # one shared pace for all threads: under 100 a minute
+            t=max(time.time(),nxt[0]);nxt[0]=t+.64
+        time.sleep(max(0,t-time.time()))
+        if stop[0] or time.time()-T0>CAP: return None
+        try: d=json.load(urllib.request.urlopen(urllib.request.Request("https://api.openverse.org/v1/images/?"+urllib.parse.urlencode(dict(q=q,license_type="modification",page_size=50,mature="false")),headers=H),timeout=30))
+        except urllib.error.HTTPError as e:
+            if e.code==429:
+                w=int(e.headers.get("Retry-After") or 60)
+                if w>120: stop[0]="daily limit";return None
+                with L: nxt[0]=time.time()+w+1
+                continue
+            if e.code<500: print(q,e.code,flush=True);return 0
+            time.sleep(2);continue
+        except OSError: time.sleep(2);continue
+        with L:
+            log[q]=d["result_count"]
+            if ev:
+                for r in d["results"]:
+                    x=raw.setdefault(r["id"],{k:r.get(k) for k in("id","title","creator","license","license_version","license_url","foreign_landing_url","url","thumbnail","width","height","source")}|{"tags":[t["name"] for t in r.get("tags") or []],"ev":[]})
+                    x["ev"].append([pair,q])
+            if len(log)%100==0: save()
+        return d["result_count"]
+def save():
+    for p,d in((OUT,raw),(LOG,log)): json.dump(d,open(p+".tmp","w"),ensure_ascii=False);os.replace(p+".tmp",p)
+def pair(ab):
+    a,b=ab;p=" x ".join(sorted(ab))
+    for x in names(a):
+        for y in names(b):
+            if not ask(f"{x} {y}",p,False): continue
+            for m,n in((x,y),(y,x)):
+                for f in(f'"{m} {n} mix"',f'"{m} x {n}"',f'"{m} cross {n}"',f'"{m} {n} cross"',f'"{m} mix {n}"',f'"{m} and {n} mix"'): ask(f,p,True)
+todo=[c for c in itertools.combinations(S,2) if " x ".join(sorted(c)) not in have]
+if len(sys.argv)>2: todo=[c for c in todo if set(c)&set(sys.argv[2].split("|"))]
+with ThreadPoolExecutor(6) as ex: list(ex.map(pair,todo))
+save();E={}
+for i,x in raw.items():
+    for p,_ in x["ev"]: E.setdefault(p,set()).add(i)
+print("empty pairs",len(todo),"| queries",len(log),"| photos",len(raw),"| pairs with a phrase match",len(E),"|",stop[0] or ("time cap" if time.time()-T0>CAP else "finished"))

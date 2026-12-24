@@ -15,3 +15,4 @@ data/openverse_candidates.json
 data/review_*.json
 data/*.log
 data/*.tmp
+data/openverse_phrase*.json
