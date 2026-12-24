@@ -7,16 +7,19 @@ def path(r,prefix):
 def sheets(R,prefix,cap=50):
     t0=time.time();bad=[]
     from concurrent.futures import ThreadPoolExecutor
-    late=[]
+    late=[];AUTH={}
+    if any("openverse" in r["thumb"] for r in R):
+        from ov import token
+        AUTH={"Authorization":"Bearer "+token()}
     def get(r):
         f=path(r,prefix)
         if os.path.exists(f): return
         if time.time()-t0>cap: late.append(r["id"]);return
         try:
-            q=lambda u:urllib.request.urlopen(urllib.request.Request(u,headers={"User-Agent":"breed-photo-catalogue/0.1"}),timeout=12).read()
+            q=lambda u:urllib.request.urlopen(urllib.request.Request(u,headers={"User-Agent":"breed-photo-catalogue/0.1",**(AUTH if u.startswith("https://api.openverse.org/") else {})}),timeout=12).read()
             try: b=q(r["thumb"])
             except urllib.error.HTTPError as e:
-                if e.code!=424 or "ov" not in r: raise
+                if e.code!=424 or "ov" not in r or "wikimedia.org" in r["ov"]["url"]: raise # Wikimedia is throttling us; leave it alone
                 b=q(r["ov"]["url"]) # Openverse couldn't make a thumbnail; ask the original host
             im=Image.open(io.BytesIO(b)).convert("RGB");im.thumbnail((640,640));im.save(f,quality=88);time.sleep(.3)
         except urllib.error.HTTPError as e:

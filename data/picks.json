@@ -2042,5 +2042,495 @@
   "license": "CC BY-NC-SA 2.0",
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
   "source": "https://www.flickr.com/photos/26373136@N00/4125336448"
+ },
+ {
+  "key": "55dd87e8-2c1d-4971-b0fb-4306747e6550",
+  "pair": "Border Collie x German Shepherd Dog",
+  "file": "data/reviewthumbs/55dd87e8-2c1d-4971-b0fb-4306747e6550.jpg",
+  "focus": [
+   0.5,
+   0.5,
+   1.2
+  ],
+  "artist": "Jess Mann",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/w/index.php?curid=82601693"
+ },
+ {
+  "key": "1b25616e-5243-4e19-a816-ad8f947cf17b",
+  "pair": "Border Collie x German Shepherd Dog",
+  "file": "data/reviewthumbs/1b25616e-5243-4e19-a816-ad8f947cf17b.jpg",
+  "focus": [
+   0.5,
+   0.5,
+   1
+  ],
+  "artist": "rawpixel.com",
+  "license": "CC0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://www.rawpixel.com/image/6071742/free-public-domain-cc0-photo"
+ },
+ {
+  "key": "eda00aae-acec-450b-93cc-c77b588214b8",
+  "pair": "Boston Terrier x Russell Terrier",
+  "file": "data/reviewthumbs/eda00aae-acec-450b-93cc-c77b588214b8.jpg",
+  "focus": [
+   0.5,
+   0.5,
+   1
+  ],
+  "artist": "bguilas21",
+  "license": "CC BY-NC-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+  "source": "https://www.flickr.com/photos/34580964@N08/15055648127"
+ },
+ {
+  "key": "875937fc-95f3-467b-b47b-eaa9bea2d58a",
+  "pair": "Boston Terrier x Russell Terrier",
+  "file": "data/reviewthumbs/875937fc-95f3-467b-b47b-eaa9bea2d58a.jpg",
+  "focus": [
+   0.4,
+   0.5,
+   1
+  ],
+  "artist": "bguilas21",
+  "license": "CC BY-NC-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+  "source": "https://www.flickr.com/photos/34580964@N08/15930271171"
+ },
+ {
+  "key": "674d3a8e-6157-4063-91a7-7b26bd486257",
+  "pair": "Chihuahua x Rottweiler",
+  "file": "data/reviewthumbs/674d3a8e-6157-4063-91a7-7b26bd486257.jpg",
+  "focus": [
+   0.5,
+   0.2,
+   1
+  ],
+  "artist": "permanently scatterbrained",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/88774309@N00/3984606883"
+ },
+ {
+  "key": "87c767f2-6e32-4364-b797-8a074484dfb3",
+  "pair": "Bichon Frise x Maltese",
+  "file": "data/reviewthumbs/87c767f2-6e32-4364-b797-8a074484dfb3.jpg",
+  "focus": [
+   0.5,
+   0.4,
+   1
+  ],
+  "artist": "Pannlann",
+  "license": "CC BY-NC-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+  "source": "https://www.flickr.com/photos/63123287@N08/33937503072"
+ },
+ {
+  "key": "c9e27ca9-4fd2-4706-b378-e9a786da20fa",
+  "pair": "Bichon Frise x Miniature Schnauzer",
+  "file": "data/reviewthumbs/c9e27ca9-4fd2-4706-b378-e9a786da20fa.jpg",
+  "focus": [
+   0.5,
+   0.3,
+   1
+  ],
+  "artist": "pawpaddogs",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/148081004@N03/48715514008"
+ },
+ {
+  "key": "2ce65a4d-1d90-442c-b99e-df1de83f3375",
+  "pair": "Cocker Spaniel x Golden Retriever",
+  "file": "data/reviewthumbs/2ce65a4d-1d90-442c-b99e-df1de83f3375.jpg",
+  "focus": [
+   0.5,
+   0.2,
+   1
+  ],
+  "artist": "Viiticus",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/w/index.php?curid=112597677"
+ },
+ {
+  "key": "d74c63f2-0a17-4c56-997d-fc4d92bddf8e",
+  "pair": "Collie x Staffordshire Bull Terrier",
+  "file": "data/reviewthumbs/d74c63f2-0a17-4c56-997d-fc4d92bddf8e.jpg",
+  "focus": [
+   0.5,
+   0.5,
+   1.4
+  ],
+  "artist": "Kolforn (Kolforn) I'd appreciate if you could mail me (Kolforn@gmail.com) if you want to use this picture out of the Wikimedia project scope. .mw-parser-output .responsive-license-cc{clear:both;text-align:center;box-sizing:border-box;width:100%;justify-content:space-around;align-items:center;margin:0.5em auto;color:var(--color-base,#202122);background-color:var(--background-color-neutral-subtle,#f9f9f9);border-width:2px;border-style:solid;border-top-color:var(--border-color-subtle,#e0e0e0);border-right-color:var(--border-color-subtle,#e0e0e0);border-bottom-color:var(--border-color-subtle,#e0e0e0);border-left-color:var(--border-color-subtle,#e0e0e0);border-spacing:8px;display:flex}.mw-parser-output .responsive-license-cc div{margin:4px}.mw-parser-output .rlicense-text div{margin:0.5em auto}@media screen and (max-width:640px){.mw-parser-output .responsive-license-cc{flex-flow:column}.mw-parser-output .rlicense-text{order:1}} This file is licensed under the Creative Commons Attribution-Share Alike 4.0 International license. You are free: to share – to copy, distribute and transmit the work to remix – to adapt the work Under the following conditions: attribution – You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use. share alike – If you remix, transform, or build upon the material, you must distribute your contributions under the same or compatible license as the original.https://creativecommons.org/licenses/by-sa/4.0CC BY-SA 4.0 Creative Commons Attribution-Share Alike 4.0 truetrue",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/w/index.php?curid=112469355"
+ },
+ {
+  "key": "18fe50af-c939-4eed-8418-e1ec1d148cd6",
+  "pair": "Australian Cattle Dog x Boxer",
+  "file": "data/reviewthumbs/18fe50af-c939-4eed-8418-e1ec1d148cd6.jpg",
+  "focus": [
+   0.4,
+   0.5,
+   1.5
+  ],
+  "artist": "jackiebese",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "source": "https://www.flickr.com/photos/52467670@N04/5201569883"
+ },
+ {
+  "key": "5e0b042f-412c-40bd-904c-c128a8ea8efc",
+  "pair": "Bernese Mountain Dog x Labrador Retriever",
+  "file": "data/reviewthumbs/5e0b042f-412c-40bd-904c-c128a8ea8efc.jpg",
+  "focus": [
+   0.5,
+   0.2,
+   1
+  ],
+  "artist": "solodre",
+  "license": "CC0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://www.flickr.com/photos/187847657@N05/49759164232"
+ },
+ {
+  "key": "1166abad-b39b-4298-8385-83e6dca07eaa",
+  "pair": "Border Collie x Pembroke Welsh Corgi",
+  "file": "data/reviewthumbs/1166abad-b39b-4298-8385-83e6dca07eaa.jpg",
+  "focus": [
+   0.4,
+   0.5,
+   1
+  ],
+  "artist": "Mr Padraig",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/41489545@N00/15064414101"
+ },
+ {
+  "key": "fd3f4de7-e48f-4345-b3bf-41fde2c151b8",
+  "pair": "Border Collie x Poodle",
+  "file": "data/reviewthumbs/fd3f4de7-e48f-4345-b3bf-41fde2c151b8.jpg",
+  "focus": [
+   0.5,
+   0.4,
+   1
+  ],
+  "artist": "Pannlann",
+  "license": "CC BY-NC-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+  "source": "https://www.flickr.com/photos/63123287@N08/34377205951"
+ },
+ {
+  "key": "76f305e4-5a9c-49b7-bf65-abf50ec00d5a",
+  "pair": "Boston Terrier x French Bulldog",
+  "file": "data/reviewthumbs/76f305e4-5a9c-49b7-bf65-abf50ec00d5a.jpg",
+  "focus": [
+   0.7,
+   0.5,
+   1
+  ],
+  "artist": "theduckmanz",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "source": "https://www.flickr.com/photos/41913883@N07/35567457292"
+ },
+ {
+  "key": "e24b549f-c0bc-4f30-8c24-719d3ea3d023",
+  "pair": "Boxer x Mastiff",
+  "file": "data/reviewthumbs/e24b549f-c0bc-4f30-8c24-719d3ea3d023.jpg",
+  "focus": [
+   0.5,
+   0.5,
+   1
+  ],
+  "artist": "RWayne",
+  "license": "CC BY-NC-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+  "source": "https://www.flickr.com/photos/38652841@N00/4417529202"
+ },
+ {
+  "key": "ffa6c125-d1aa-483c-a0dd-14c63ebe7451",
+  "pair": "Boxer x Rottweiler",
+  "file": "data/reviewthumbs/ffa6c125-d1aa-483c-a0dd-14c63ebe7451.jpg",
+  "focus": [
+   0.5,
+   0.5,
+   1
+  ],
+  "artist": "MSVG",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/13907834@N00/15498857674"
+ },
+ {
+  "key": "5ccba05d-3265-47e6-8a31-a80277dbb32b",
+  "pair": "Cavalier King Charles Spaniel x Labrador Retriever",
+  "file": "data/reviewthumbs/5ccba05d-3265-47e6-8a31-a80277dbb32b.jpg",
+  "focus": [
+   0.5,
+   0.4,
+   1
+  ],
+  "artist": "Pannlann",
+  "license": "CC BY-NC-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+  "source": "https://www.flickr.com/photos/63123287@N08/32479119955"
+ },
+ {
+  "key": "dcca53d0-770a-4f2a-b1ca-ac62e1d5c6ed",
+  "pair": "Cavalier King Charles Spaniel x Pug",
+  "file": "data/reviewthumbs/dcca53d0-770a-4f2a-b1ca-ac62e1d5c6ed.jpg",
+  "focus": [
+   0.6,
+   0.5,
+   1
+  ],
+  "artist": "bparo2003",
+  "license": "CC BY-NC-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+  "source": "https://www.flickr.com/photos/40391971@N00/3802579177"
+ },
+ {
+  "key": "aadd221f-b422-466e-b855-0fe7598d800e",
+  "pair": "Chihuahua x Pekingese",
+  "file": "data/reviewthumbs/aadd221f-b422-466e-b855-0fe7598d800e.jpg",
+  "focus": [
+   0.5,
+   0.4,
+   1
+  ],
+  "artist": "Pannlann",
+  "license": "CC BY-NC-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+  "source": "https://www.flickr.com/photos/63123287@N08/30718023566"
+ },
+ {
+  "key": "e236bccd-0fb4-44dc-8031-776dd70242e1",
+  "pair": "Chihuahua x Poodle",
+  "file": "data/reviewthumbs/e236bccd-0fb4-44dc-8031-776dd70242e1.jpg",
+  "focus": [
+   0.5,
+   0.2,
+   1
+  ],
+  "artist": "abevil30",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "source": "https://www.flickr.com/photos/31202041@N06/15555175878"
+ },
+ {
+  "key": "5e8659df-a7e9-4538-ba6c-b844bf4c1f94",
+  "pair": "Chihuahua x Russell Terrier",
+  "file": "data/reviewthumbs/5e8659df-a7e9-4538-ba6c-b844bf4c1f94.jpg",
+  "focus": [
+   0.5,
+   0.2,
+   1
+  ],
+  "artist": "Jonathan Ryan - Tipperaryphotos.com",
+  "license": "CC BY-NC-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+  "source": "https://www.flickr.com/photos/10891887@N08/42568814151"
+ },
+ {
+  "key": "c3436b7a-b88b-43cb-932d-3e5573407dd0",
+  "pair": "Chihuahua x Russell Terrier",
+  "file": "data/reviewthumbs/c3436b7a-b88b-43cb-932d-3e5573407dd0.jpg",
+  "focus": [
+   0.5,
+   0.2,
+   1
+  ],
+  "artist": "colorisgray",
+  "license": "CC BY-NC 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc/2.0/",
+  "source": "https://www.flickr.com/photos/33864506@N03/4821532450"
+ },
+ {
+  "key": "c81de0cf-6a98-4035-ac17-ac38a66a5810",
+  "pair": "Chinese Shar-Pei x Collie",
+  "file": "data/reviewthumbs/c81de0cf-6a98-4035-ac17-ac38a66a5810.jpg",
+  "focus": [
+   0.5,
+   0.2,
+   1
+  ],
+  "artist": "Lil Shepherd",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/28827847@N08/5775417491"
+ },
+ {
+  "key": "6868f796-0d74-462d-a4d1-1cb259f0da7f",
+  "pair": "Chinese Shar-Pei x German Shepherd Dog",
+  "file": "data/reviewthumbs/6868f796-0d74-462d-a4d1-1cb259f0da7f.jpg",
+  "focus": [
+   0.5,
+   0.5,
+   1
+  ],
+  "artist": "Digital Media Werx",
+  "license": "CC BY-NC-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+  "source": "https://www.flickr.com/photos/21278333@N07/2070208494"
+ },
+ {
+  "key": "b3500f04-6542-4347-aac7-eb1f3f4256df",
+  "pair": "Chow Chow x Golden Retriever",
+  "file": "data/reviewthumbs/b3500f04-6542-4347-aac7-eb1f3f4256df.jpg",
+  "focus": [
+   0.5,
+   0.2,
+   1
+  ],
+  "artist": "richcollins77",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/22761010@N02/9584745452"
+ },
+ {
+  "key": "9511b235-3731-4144-a2d1-436ae2002056",
+  "pair": "Chow Chow x Labrador Retriever",
+  "file": "data/reviewthumbs/9511b235-3731-4144-a2d1-436ae2002056.jpg",
+  "focus": [
+   0.2,
+   0.5,
+   1
+  ],
+  "artist": "+ Kyle Blanchard. Some Rights Reserved Kyle Blanch",
+  "license": "CC BY-NC-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+  "source": "https://www.flickr.com/photos/32595053@N04/3268382195"
+ },
+ {
+  "key": "7397c786-d865-4c6e-988e-be2522a71a99",
+  "pair": "Dachshund x Labrador Retriever",
+  "file": "data/reviewthumbs/7397c786-d865-4c6e-988e-be2522a71a99.jpg",
+  "focus": [
+   0.3,
+   0.5,
+   1
+  ],
+  "artist": "sitharus",
+  "license": "CC BY-NC-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+  "source": "https://www.flickr.com/photos/50101376@N00/393812643"
+ },
+ {
+  "key": "658f85e1-8501-4a05-a154-8c8a6f32333d",
+  "pair": "Dachshund x Russell Terrier",
+  "file": "data/reviewthumbs/658f85e1-8501-4a05-a154-8c8a6f32333d.jpg",
+  "focus": [
+   0.3,
+   0.5,
+   1
+  ],
+  "artist": "jack berry",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/38943802@N06/3631542335"
+ },
+ {
+  "key": "cb03fb6c-9169-4454-a6e8-4f5bc159186f",
+  "pair": "Golden Retriever x Poodle",
+  "file": "data/reviewthumbs/cb03fb6c-9169-4454-a6e8-4f5bc159186f.jpg",
+  "focus": [
+   0.65,
+   0.3,
+   1.3
+  ],
+  "artist": "rawpixel.com",
+  "license": "CC0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://www.rawpixel.com/image/9677570/goldendoodle-dog"
+ },
+ {
+  "key": "3e0d21cb-e418-423a-9779-9ef5031bfc60",
+  "pair": "Great Dane x Labrador Retriever",
+  "file": "data/reviewthumbs/3e0d21cb-e418-423a-9779-9ef5031bfc60.jpg",
+  "focus": [
+   0.5,
+   0.5,
+   1
+  ],
+  "artist": "LadyJaneGrey",
+  "license": "CC BY-NC 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc/2.0/",
+  "source": "https://www.flickr.com/photos/47516631@N00/2228898256"
+ },
+ {
+  "key": "9882b59a-d577-482b-9ff0-7ac579668dd8",
+  "pair": "Labrador Retriever x Siberian Husky",
+  "file": "data/reviewthumbs/9882b59a-d577-482b-9ff0-7ac579668dd8.jpg",
+  "focus": [
+   0.3,
+   0.5,
+   1
+  ],
+  "artist": "Micah Maziar",
+  "license": "CC BY-NC-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+  "source": "https://www.flickr.com/photos/24935422@N00/37698543015"
+ },
+ {
+  "key": "aa82feb6-9997-4a1e-8f06-bad6b603c536",
+  "pair": "Maltese x Shih Tzu",
+  "file": "data/reviewthumbs/aa82feb6-9997-4a1e-8f06-bad6b603c536.jpg",
+  "focus": [
+   0.7,
+   0.5,
+   1
+  ],
+  "artist": "Pannlann",
+  "license": "CC BY-NC-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+  "source": "https://www.flickr.com/photos/63123287@N08/29698611250"
+ },
+ {
+  "key": "f5cb9fca-1e2e-44f6-b019-02e40d891868",
+  "pair": "Rottweiler x Siberian Husky",
+  "file": "data/reviewthumbs/f5cb9fca-1e2e-44f6-b019-02e40d891868.jpg",
+  "focus": [
+   0.5,
+   0.2,
+   1
+  ],
+  "artist": "spikeonthewater@me.com",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "source": "https://www.flickr.com/photos/53512913@N06/28589537343"
+ },
+ {
+  "key": "8af79f3a-f1b0-481c-a980-2efff550e8a6",
+  "pair": "Russell Terrier x Shih Tzu",
+  "file": "data/reviewthumbs/8af79f3a-f1b0-481c-a980-2efff550e8a6.jpg",
+  "focus": [
+   0.5,
+   0.4,
+   1
+  ],
+  "artist": "Pannlann",
+  "license": "CC BY-NC-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+  "source": "https://www.flickr.com/photos/63123287@N08/32363293513"
+ },
+ {
+  "key": "b2ef543d-45fd-4da1-bc3e-8b4f35c057e1",
+  "pair": "Shih Tzu x Yorkshire Terrier",
+  "file": "data/reviewthumbs/b2ef543d-45fd-4da1-bc3e-8b4f35c057e1.jpg",
+  "focus": [
+   0.4,
+   0.5,
+   1
+  ],
+  "artist": "Michael | Ruiz",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/23957873@N07/3222563287"
  }
 ]

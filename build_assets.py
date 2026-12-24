@@ -36,7 +36,8 @@ if __name__=="__main__":
     while left:
         ok=sorted(left-KEEP if len(left)>12 and left-KEEP else left,reverse=True)
         n=min(ok,key=lambda x:sum(x in e and e<=left for e in E));left.remove(n);out.append(n)
-    rank={n:i for i,n in enumerate(list(reversed(out))[:SHOW])};B=sorted((b for b in B if b["name"] in rank),key=lambda b:rank[b["name"]]);N=len(B)
+    # best-covered breeds, shown A-Z
+    rank={n:i for i,n in enumerate(sorted(list(reversed(out))[:SHOW]))};B=sorted((b for b in B if b["name"] in rank),key=lambda b:rank[b["name"]]);N=len(B)
     V={p:v for p,v in V.items() if set(p.split(" x "))<=set(rank)}
     P="web/public";os.makedirs(P+"/photos",exist_ok=True);os.makedirs("web/data",exist_ok=True)
     import glob
