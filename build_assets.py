@@ -23,16 +23,25 @@ def crop(f,foc,s):
     return im.resize((s,s),Image.LANCZOS,(x,y,x+k,y+k))
 if __name__=="__main__":
     B=sorted(json.load(open("data/breeds.json")),key=lambda b:b["name"].replace("ö","o"))
+    cr=lambda r:dict(artist=" ".join((r.get("artist") or "Unknown").split())[:160],license=r["license"],licenseUrl=r.get("license_url"),source=r["source"])
     R={r["id"]:r for r in json.load(open("data/mix_candidates.json"))}
-    main={R[i]["pair"]:i for i in MIX};alt={R[i]["pair"]:i for i in ALT}
-    assert len(main)==len(MIX) and len(alt)==len(ALT) and set(alt)<=set(main),"bad pair choice"
-    # Fullest corner first: repeatedly drop the breed with the fewest remaining mixes, then reverse.
-    left={b["name"] for b in B};E=[set(p.split(" x ")) for p in main];out=[]
+    SHOW=int(os.environ.get("BREEDS","45"));KEEP={"Pit Bull"}
+    # photo lists per pair: hand-picked Wikimedia set first, then later reviewed picks
+    V={}
+    for D in(MIX,ALT):
+        for i,f in D.items(): V.setdefault(R[i]["pair"],[]).append((f"data/mixthumbs/{i}.jpg",f,cr(R[i])))
+    for p in json.load(open("data/picks.json")): V.setdefault(p["pair"],[]).append((p["file"],tuple(p["focus"]),cr(p)))
+    # Fullest set: repeatedly drop the breed with the fewest remaining mixes; the last survivors come first.
+    left={b["name"] for b in B};E=[set(p.split(" x ")) for p in V];out=[]
     while left:
-        n=min(sorted(left,reverse=True),key=lambda x:sum(x in e and e<=left for e in E));left.remove(n);out.append(n)
-    rank={n:i for i,n in enumerate(reversed(out))};B.sort(key=lambda b:rank[b["name"]]);N=len(B)
+        ok=sorted(left-KEEP if len(left)>12 and left-KEEP else left,reverse=True)
+        n=min(ok,key=lambda x:sum(x in e and e<=left for e in E));left.remove(n);out.append(n)
+    rank={n:i for i,n in enumerate(list(reversed(out))[:SHOW])};B=sorted((b for b in B if b["name"] in rank),key=lambda b:rank[b["name"]]);N=len(B)
+    V={p:v for p,v in V.items() if set(p.split(" x "))<=set(rank)}
     P="web/public";os.makedirs(P+"/photos",exist_ok=True);os.makedirs("web/data",exist_ok=True)
-    T=160;COL=16;cr=lambda r:dict(artist=" ".join((r.get("artist") or "Unknown").split())[:160],license=r["license"],licenseUrl=r.get("license_url"),source=r["source"])
+    import glob
+    for f in glob.glob(P+"/photos/*.webp"): os.remove(f)
+    T=160;COL=16
     def atlas(items,name):
         A=Image.new("RGB",(COL*T,math.ceil(len(items)/COL)*T))
         for i,(f,foc,o) in enumerate(items):
@@ -40,14 +49,13 @@ if __name__=="__main__":
         A.save(f"{P}/{name}.webp",quality=80);A.save(f"data/sheets/atlas-{name}.jpg",quality=80)
     atlas([(f"data/thumbs/{slug(b['name'])}.jpg",BF.get(b["name"],(c,.4,1)),slug(b["name"])) for b in B],"breeds")
     items=[];photos=[];cells=[]
-    def add(i,foc,suffix=""):
-        o="mix-"+"-x-".join(slug(x) for x in R[i]["pair"].split(" x "))+suffix
-        items.append((f"data/mixthumbs/{i}.jpg",foc,o));photos.append(dict(img=o,**cr(R[i])));return len(photos)-1
-    for p,i in main.items():
-        a,b=sorted(rank[x] for x in p.split(" x "));m=add(i,MIX[i]);cells.append([a,b,m])
-        cells.append([b,a,add(alt[p],ALT[alt[p]],"-2") if p in alt else m])
+    def add(p,k):
+        f,foc,credit=V[p][k];o="mix-"+"-x-".join(slug(x) for x in p.split(" x "))+("-2" if k else "")
+        items.append((f,foc,o));photos.append(dict(img=o,**credit));return len(photos)-1
+    for p in V:
+        a,b=sorted(rank[x] for x in p.split(" x "));m=add(p,0);cells.append([a,b,m]);cells.append([b,a,add(p,1) if len(V[p])>1 else m])
     atlas(items,"mixes")
     json.dump(dict(breeds=[dict(name=b["name"],slug=slug(b["name"]),side="right" if b["name"] in RIGHT else "center" if b["name"] in MIDDLE else "left",**cr(b)) for b in B],photos=photos,cells=cells),open("web/data/grid.json","w"),ensure_ascii=False)
-    print(N,"breeds",len(main),"mixes",len(photos),"mix photos; first:",[b["name"] for b in B[:12]])
-    for n in(8,12,20): print(n,"corner filled",f"{sum(r<n and q<n for r,q,_ in cells)/(n*n-n):.0%}")
+    print(N,"breeds",len(V),"mixes",len(photos),"mix photos; first:",[b["name"] for b in B[:12]])
+    for n in sorted({12,20,30,N}): print(n,"corner filled",f"{sum(r<n and q<n for r,q,_ in cells)/(n*n-n):.0%}")
     print({f:os.path.getsize(P+"/"+f)//1024 for f in("breeds.webp","mixes.webp")},"KB")

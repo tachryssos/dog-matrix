@@ -3214,5 +3214,21 @@
   "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/V%C3%A4stg%C3%B6taspets_hane_5_%C3%A5r.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
   "w": 3386,
   "h": 2250
+ },
+ {
+  "name": "Pit Bull",
+  "wiki": "American Pit Bull Terrier",
+  "group": "Other",
+  "article": "American Pit Bull Terrier",
+  "missing": false,
+  "file": "001 American Pit Bull Terrier.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "https://www.flickr.com/people/geoggirl/",
+  "source": "https://commons.wikimedia.org/wiki/File:001_American_Pit_Bull_Terrier.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/001_American_Pit_Bull_Terrier.jpg/330px-001_American_Pit_Bull_Terrier.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/001_American_Pit_Bull_Terrier.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "w": 3600,
+  "h": 2249
  }
 ]

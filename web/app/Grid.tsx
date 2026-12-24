@@ -353,7 +353,7 @@ export default function Grid({ data }: { data: GridData }) {
               {mix ? <CreditLine of={mix} /> : pure ? <CreditLine of={A} /> : (
                 <><CreditLine of={A} label={A.name} /><CreditLine of={B} label={B.name} /></>
               )}
-              <p className="credit">Photos are resized and cropped in the matrix.</p>
+              <p className="credit">Photos are resized and cropped in the matrix. Made using <a href="https://openverse.org" target="_blank" rel="noreferrer">Openverse</a>, which has not endorsed or certified this site.</p>
             </div>
             <button className="close" onClick={() => dialog.current?.close()}>Close</button>
           </article>
