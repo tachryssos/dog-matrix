@@ -5,10 +5,10 @@ import "./globals.css";
 const face = Bricolage_Grotesque({ subsets: ["latin"], variable: "--face" });
 
 export const metadata: Metadata = {
-  title: "Dog Mix Grid",
-  description: "Every dog breed crossed with every other dog breed, in one giant photo grid.",
+  title: "Dog Matrix",
+  description: "Every dog breed crossed with every other dog breed, in one giant matrix.",
 };
-export const viewport: Viewport = { themeColor: "#16211c" };
+export const viewport: Viewport = { themeColor: "#0d0e10" };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
