@@ -1,6 +1,6 @@
 # Dog Mix Grid
 
-Every AKC-style breed crossed with every other breed. `web/` is the Next.js site (static export); `render.yaml` deploys it to Render.
+Every AKC-style breed crossed with every other breed. `web/` is the Next.js site ; `render.yaml` runs it on Render as a Node web service.
 
 - Run locally: `cd web && npm install && npm run dev`
 - Photo pipeline: `breeds.py` → `breed_photos.py` → `thumbs.py`; `harvest_commons.py` → `pairs.py` → `mix_photos.py`; then `build_assets.py` writes `web/public` and `web/data`.
