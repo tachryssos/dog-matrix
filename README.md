@@ -1,0 +1,8 @@
+# Dog Mix Grid
+
+Every AKC-style breed crossed with every other breed. `web/` is the Next.js site (static export); `render.yaml` deploys it to Render.
+
+- Run locally: `cd web && npm install && npm run dev`
+- Photo pipeline: `breeds.py` → `breed_photos.py` → `thumbs.py`; `harvest_commons.py` → `pairs.py` → `mix_photos.py`; then `build_assets.py` writes `web/public` and `web/data`.
+- Hand-reviewed choices live in `build_assets.py` (crops, chosen mixes) and `data/*_overrides.json`.
+- `.env` holds the Openverse key and is never committed.

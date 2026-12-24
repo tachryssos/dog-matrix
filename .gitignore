@@ -1,0 +1,10 @@
+.env
+.venv/
+data/thumbs/
+data/sheets/
+data/mixthumbs/
+__pycache__/
+.DS_Store
+web/node_modules/
+web/.next/
+web/out/

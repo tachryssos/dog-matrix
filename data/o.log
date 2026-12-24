@@ -1,0 +1,21 @@
+common labrador husky results 8 likely 5 ["A Labrador's Golden Smile", "She's a Sassy One", '']
+common labrador dachshund results 2 likely 2 ['Dachshund Mix Puppy - Rocko', 'Dachshund Mix Black Rocko']
+common pug corgi results 1 likely 1 ['2012\uf0226\uf0228 Dusty the Corgi Mix Tosh']
+common beagle corgi results 4 likely 2 ['mcbutters--adopted!', 'mcbutters--adopted!']
+common poodle chihuahua results 7 likely 4 ['I told her to stand like that!', 'Frightened Little Guys!', 'Under the Watchful Eye']
+common beagle boxer results 3 likely 1 ["Guess what? I'm a Boxer/Beagle mix!"]
+common poodle corgi results 0 likely 0 []
+common poodle dachshund results 21 likely 7 ['Juno the pup', 'Juno the pup', 'Juno the pup']
+== common 7 of 8
+common-rare pug briard results 0 likely 0 []
+common-rare labrador otterhound results 0 likely 0 []
+HTTP 429 pug otterhound 86366
+HTTP 429 rottweiler briard 86362
+HTTP 429 beagle whippet 86358
+HTTP 429 boxer komondor 86354
+== common-rare 0 of 2
+HTTP 429 borzoi kuvasz 86349
+HTTP 429 saluki komondor 86345
+HTTP 429 otterhound briard 86341
+HTTP 429 basenji harrier 86337
+== rare 0 of 0

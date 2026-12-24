@@ -1,0 +1,3192 @@
+[
+ {
+  "pair": [
+   "labrador",
+   "husky"
+  ],
+  "total": 8,
+  "matches": [
+   {
+    "id": "7df2cde7-f9f4-4ad0-a0d4-52bd2874aad6",
+    "title": "A Labrador's Golden Smile",
+    "indexed_on": "2020-04-17T23:15:23.140841Z",
+    "foreign_landing_url": "https://www.flickr.com/photos/55932599@N06/6315546164",
+    "url": "https://live.staticflickr.com/6109/6315546164_2a32c937b4_b.jpg",
+    "creator": "Bad Apple Photography",
+    "creator_url": "https://www.flickr.com/photos/55932599@N06",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "provider": "flickr",
+    "source": "flickr",
+    "category": null,
+    "filesize": null,
+    "filetype": null,
+    "tags": [
+     {
+      "name": "animal",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "bandana",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "brown",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "cc",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "commons",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "creative",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "dog",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "domestic",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "domesticated",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "eyes",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "husky",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "labrador",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "mix",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "nose",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "piper",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "puppy",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "red",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "siberian",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "stock",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "wet",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "animal",
+      "accuracy": 0.9707,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "canine",
+      "accuracy": 0.97652,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "cute",
+      "accuracy": 0.93894,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "dog",
+      "accuracy": 0.99781,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "mammal",
+      "accuracy": 0.98236,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "pet",
+      "accuracy": 0.98592,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "portrait",
+      "accuracy": 0.98045,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "puppy",
+      "accuracy": 0.94084,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "retriever",
+      "accuracy": 0.92766,
+      "unstable__provider": "clarifai"
+     }
+    ],
+    "attribution": "\"A Labrador's Golden Smile\" by Bad Apple Photography is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
+    "fields_matched": [
+     "title",
+     "tags.name"
+    ],
+    "mature": false,
+    "height": 1024,
+    "width": 685,
+    "thumbnail": "https://api.openverse.org/v1/images/7df2cde7-f9f4-4ad0-a0d4-52bd2874aad6/thumb/",
+    "detail_url": "https://api.openverse.org/v1/images/7df2cde7-f9f4-4ad0-a0d4-52bd2874aad6/",
+    "related_url": "https://api.openverse.org/v1/images/7df2cde7-f9f4-4ad0-a0d4-52bd2874aad6/related/",
+    "unstable__sensitivity": []
+   },
+   {
+    "id": "7723d391-6d76-4390-9864-778ba90be83c",
+    "title": "She's a Sassy One",
+    "indexed_on": "2020-04-17T23:15:23.140841Z",
+    "foreign_landing_url": "https://www.flickr.com/photos/55932599@N06/6315023635",
+    "url": "https://live.staticflickr.com/6031/6315023635_3e7435ee8e_b.jpg",
+    "creator": "Bad Apple Photography",
+    "creator_url": "https://www.flickr.com/photos/55932599@N06",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "provider": "flickr",
+    "source": "flickr",
+    "category": null,
+    "filesize": null,
+    "filetype": null,
+    "tags": [
+     {
+      "name": "animal",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "bandana",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "brown",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "cc",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "commons",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "creative",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "dog",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "domestic",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "domesticated",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "ears",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "eyes",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "husky",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "labrador",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "leopard",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "mix",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "nose",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "piper",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "puppy",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "red",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "siberian",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "stock",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "wet",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     }
+    ],
+    "attribution": "\"She's a Sassy One\" by Bad Apple Photography is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
+    "fields_matched": [
+     "tags.name"
+    ],
+    "mature": false,
+    "height": 1024,
+    "width": 685,
+    "thumbnail": "https://api.openverse.org/v1/images/7723d391-6d76-4390-9864-778ba90be83c/thumb/",
+    "detail_url": "https://api.openverse.org/v1/images/7723d391-6d76-4390-9864-778ba90be83c/",
+    "related_url": "https://api.openverse.org/v1/images/7723d391-6d76-4390-9864-778ba90be83c/related/",
+    "unstable__sensitivity": []
+   },
+   {
+    "id": "30d4fa02-b23b-41b9-8da7-1c08d87a7889",
+    "title": "",
+    "indexed_on": "2020-04-17T23:15:23.140841Z",
+    "foreign_landing_url": "https://www.flickr.com/photos/55932599@N06/6315028589",
+    "url": "https://live.staticflickr.com/6235/6315028589_bbb9151ee7_b.jpg",
+    "creator": "Bad Apple Photography",
+    "creator_url": "https://www.flickr.com/photos/55932599@N06",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "provider": "flickr",
+    "source": "flickr",
+    "category": null,
+    "filesize": null,
+    "filetype": null,
+    "tags": [
+     {
+      "name": "animal",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "bandana",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "brown",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "cc",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "commons",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "creative",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "dog",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "domestic",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "domesticated",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "eyes",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "husky",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "labrador",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "mix",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "nose",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "piper",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "puppy",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "red",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "siberian",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "stock",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "wet",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "animal",
+      "accuracy": 0.98083,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "canine",
+      "accuracy": 0.93864,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "cute",
+      "accuracy": 0.97651,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "dog",
+      "accuracy": 0.99605,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "eye",
+      "accuracy": 0.90234,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "looking",
+      "accuracy": 0.93637,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "mammal",
+      "accuracy": 0.95469,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "nature",
+      "accuracy": 0.93937,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "one",
+      "accuracy": 0.95281,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "outdoors",
+      "accuracy": 0.93442,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "pet",
+      "accuracy": 0.97432,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "portrait",
+      "accuracy": 0.99556,
+      "unstable__provider": "clarifai"
+     }
+    ],
+    "attribution": "This work by Bad Apple Photography is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
+    "fields_matched": [
+     "tags.name"
+    ],
+    "mature": false,
+    "height": 685,
+    "width": 1024,
+    "thumbnail": "https://api.openverse.org/v1/images/30d4fa02-b23b-41b9-8da7-1c08d87a7889/thumb/",
+    "detail_url": "https://api.openverse.org/v1/images/30d4fa02-b23b-41b9-8da7-1c08d87a7889/",
+    "related_url": "https://api.openverse.org/v1/images/30d4fa02-b23b-41b9-8da7-1c08d87a7889/related/",
+    "unstable__sensitivity": []
+   },
+   {
+    "id": "42197d70-3187-4f24-9b7c-8108252fceb5",
+    "title": "",
+    "indexed_on": "2020-04-17T23:15:23.140841Z",
+    "foreign_landing_url": "https://www.flickr.com/photos/55932599@N06/6315542972",
+    "url": "https://live.staticflickr.com/6232/6315542972_833c267b4d_b.jpg",
+    "creator": "Bad Apple Photography",
+    "creator_url": "https://www.flickr.com/photos/55932599@N06",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "provider": "flickr",
+    "source": "flickr",
+    "category": null,
+    "filesize": null,
+    "filetype": null,
+    "tags": [
+     {
+      "name": "animal",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "bandana",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "brown",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "cc",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "commons",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "creative",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "dog",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "domestic",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "domesticated",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "eyes",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "husky",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "labrador",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "mix",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "nose",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "piper",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "puppy",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "red",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "siberian",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "stock",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "wet",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     }
+    ],
+    "attribution": "This work by Bad Apple Photography is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
+    "fields_matched": [
+     "tags.name"
+    ],
+    "mature": false,
+    "height": 1024,
+    "width": 685,
+    "thumbnail": "https://api.openverse.org/v1/images/42197d70-3187-4f24-9b7c-8108252fceb5/thumb/",
+    "detail_url": "https://api.openverse.org/v1/images/42197d70-3187-4f24-9b7c-8108252fceb5/",
+    "related_url": "https://api.openverse.org/v1/images/42197d70-3187-4f24-9b7c-8108252fceb5/related/",
+    "unstable__sensitivity": []
+   },
+   {
+    "id": "2382cb64-076a-46b8-bcd2-554b58222bca",
+    "title": "",
+    "indexed_on": "2018-11-08T17:31:32.467511Z",
+    "foreign_landing_url": "https://www.flickr.com/photos/55932599@N06/6244784664",
+    "url": "https://live.staticflickr.com/6236/6244784664_a90a1ed712_b.jpg",
+    "creator": "Bad Apple Photography",
+    "creator_url": "https://www.flickr.com/photos/55932599@N06",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "provider": "flickr",
+    "source": "flickr",
+    "category": null,
+    "filesize": null,
+    "filetype": null,
+    "tags": [
+     {
+      "name": "cc",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "commons",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "creative",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "dog",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "husky",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "labrador",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "mix",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "mud",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "pawprints",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "paws",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "piper",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "puppy",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "rain",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "retriever",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "stock",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     }
+    ],
+    "attribution": "This work by Bad Apple Photography is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
+    "fields_matched": [
+     "tags.name"
+    ],
+    "mature": false,
+    "height": 685,
+    "width": 1024,
+    "thumbnail": "https://api.openverse.org/v1/images/2382cb64-076a-46b8-bcd2-554b58222bca/thumb/",
+    "detail_url": "https://api.openverse.org/v1/images/2382cb64-076a-46b8-bcd2-554b58222bca/",
+    "related_url": "https://api.openverse.org/v1/images/2382cb64-076a-46b8-bcd2-554b58222bca/related/",
+    "unstable__sensitivity": []
+   }
+  ]
+ },
+ {
+  "pair": [
+   "labrador",
+   "dachshund"
+  ],
+  "total": 2,
+  "matches": [
+   {
+    "id": "40fd4285-1779-424a-8a95-e1ad3a552f2b",
+    "title": "Dachshund Mix Puppy - Rocko",
+    "indexed_on": "2016-11-16T20:28:21.291485Z",
+    "foreign_landing_url": "https://www.flickr.com/photos/7326810@N08/2201231110",
+    "url": "https://live.staticflickr.com/2201/2201231110_e4430a4a1b.jpg",
+    "creator": "Just chaos",
+    "creator_url": "https://www.flickr.com/photos/7326810@N08",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "provider": "flickr",
+    "source": "flickr",
+    "category": null,
+    "filesize": null,
+    "filetype": null,
+    "tags": [
+     {
+      "name": "airedale",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "animalia",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "blackanimal",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "blackanimals",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "blaxk",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "canidae",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "canis",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "carnivora",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "chordata",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "dachshund",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "dog",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "domestic",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "familiaris",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "lupus",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "mammalia",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "puppy",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "adorable",
+      "accuracy": 0.94989,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "animal",
+      "accuracy": 0.98272,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "breed",
+      "accuracy": 0.92272,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "canine",
+      "accuracy": 0.99821,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "cute",
+      "accuracy": 0.99227,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "dog",
+      "accuracy": 0.99963,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "domestic",
+      "accuracy": 0.95178,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "Labrador retriever",
+      "accuracy": 0.95105,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "little",
+      "accuracy": 0.9493,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "looking",
+      "accuracy": 0.97076,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "loyalty",
+      "accuracy": 0.91245,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "mammal",
+      "accuracy": 0.99725,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "one",
+      "accuracy": 0.97601,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "pet",
+      "accuracy": 0.99634,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "portrait",
+      "accuracy": 0.99599,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "puppy",
+      "accuracy": 0.96628,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "retriever",
+      "accuracy": 0.91696,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "sit",
+      "accuracy": 0.98366,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "sitting",
+      "accuracy": 0.9281,
+      "unstable__provider": "clarifai"
+     }
+    ],
+    "attribution": "\"Dachshund Mix Puppy - Rocko\" by Just chaos is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
+    "fields_matched": [
+     "title",
+     "tags.name"
+    ],
+    "mature": false,
+    "height": 402,
+    "width": 500,
+    "thumbnail": "https://api.openverse.org/v1/images/40fd4285-1779-424a-8a95-e1ad3a552f2b/thumb/",
+    "detail_url": "https://api.openverse.org/v1/images/40fd4285-1779-424a-8a95-e1ad3a552f2b/",
+    "related_url": "https://api.openverse.org/v1/images/40fd4285-1779-424a-8a95-e1ad3a552f2b/related/",
+    "unstable__sensitivity": []
+   },
+   {
+    "id": "e2175384-0d2a-4026-a28c-f83ee2265875",
+    "title": "Dachshund Mix Black Rocko",
+    "indexed_on": "2020-04-27T09:26:30.358534Z",
+    "foreign_landing_url": "https://www.flickr.com/photos/7326810@N08/2201230978",
+    "url": "https://live.staticflickr.com/2273/2201230978_9f04e72ae1.jpg",
+    "creator": "Just chaos",
+    "creator_url": "https://www.flickr.com/photos/7326810@N08",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "provider": "flickr",
+    "source": "flickr",
+    "category": null,
+    "filesize": null,
+    "filetype": null,
+    "tags": [
+     {
+      "name": "airedale",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "animalia",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "canidae",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "canis",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "carnivora",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "chordata",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "dog",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "domestic",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "familiaris",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "lupus",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "mammalia",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "adorable",
+      "accuracy": 0.95853,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "animal",
+      "accuracy": 0.98835,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "breed",
+      "accuracy": 0.9331,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "canine",
+      "accuracy": 0.98967,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "cute",
+      "accuracy": 0.99032,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "dog",
+      "accuracy": 0.999,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "domestic",
+      "accuracy": 0.9825,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "Labrador retriever",
+      "accuracy": 0.93192,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "little",
+      "accuracy": 0.95498,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "looking",
+      "accuracy": 0.94936,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "loyalty",
+      "accuracy": 0.90449,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "mammal",
+      "accuracy": 0.99094,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "one",
+      "accuracy": 0.90866,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "pet",
+      "accuracy": 0.99525,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "portrait",
+      "accuracy": 0.99271,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "puppy",
+      "accuracy": 0.96587,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "retriever",
+      "accuracy": 0.93244,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "sit",
+      "accuracy": 0.97849,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "studio",
+      "accuracy": 0.90103,
+      "unstable__provider": "clarifai"
+     }
+    ],
+    "attribution": "\"Dachshund Mix Black Rocko\" by Just chaos is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
+    "fields_matched": [
+     "title",
+     "tags.name"
+    ],
+    "mature": false,
+    "height": 433,
+    "width": 500,
+    "thumbnail": "https://api.openverse.org/v1/images/e2175384-0d2a-4026-a28c-f83ee2265875/thumb/",
+    "detail_url": "https://api.openverse.org/v1/images/e2175384-0d2a-4026-a28c-f83ee2265875/",
+    "related_url": "https://api.openverse.org/v1/images/e2175384-0d2a-4026-a28c-f83ee2265875/related/",
+    "unstable__sensitivity": []
+   }
+  ]
+ },
+ {
+  "pair": [
+   "pug",
+   "corgi"
+  ],
+  "total": 1,
+  "matches": [
+   {
+    "id": "a116347b-446e-4f04-a880-18b2f75033f1",
+    "title": "2012\uf0226\uf0228 Dusty the Corgi Mix Tosh",
+    "indexed_on": "2020-02-28T01:02:50.887441Z",
+    "foreign_landing_url": "https://www.flickr.com/photos/128743853@N02/16610598700",
+    "url": "https://live.staticflickr.com/7649/16610598700_2346362170_b.jpg",
+    "creator": "groomingbyshelley",
+    "creator_url": "https://www.flickr.com/photos/128743853@N02",
+    "license": "by-nd",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by-nd/2.0/",
+    "provider": "flickr",
+    "source": "flickr",
+    "category": null,
+    "filesize": null,
+    "filetype": null,
+    "tags": [
+     {
+      "name": "bath",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "bathe",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "best",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "bulldog",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "chihuahua",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "coats",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "dachsund",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "deshed",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "deshedd",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "deshedding",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "dog",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "dogs",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "downers",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "dutch",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "fur",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "groom",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "groomer",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "grooming",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "grove",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "hair",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "haired",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "hairy",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "lab",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "lisle",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "mastiff",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "mix",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "mixed",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "naperville",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "pug",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "puggle",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "rottweiler",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "schipperke",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "shed",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "shedding",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "shelley",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "shellie",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "shelly",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "shepherd",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "short",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "westmont",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "woodridge",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     }
+    ],
+    "attribution": "\"2012\uf0226\uf0228 Dusty the Corgi Mix Tosh\" by groomingbyshelley is licensed under CC BY-ND 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-nd/2.0/.",
+    "fields_matched": [
+     "title",
+     "tags.name"
+    ],
+    "mature": false,
+    "height": 1024,
+    "width": 826,
+    "thumbnail": "https://api.openverse.org/v1/images/a116347b-446e-4f04-a880-18b2f75033f1/thumb/",
+    "detail_url": "https://api.openverse.org/v1/images/a116347b-446e-4f04-a880-18b2f75033f1/",
+    "related_url": "https://api.openverse.org/v1/images/a116347b-446e-4f04-a880-18b2f75033f1/related/",
+    "unstable__sensitivity": []
+   }
+  ]
+ },
+ {
+  "pair": [
+   "beagle",
+   "corgi"
+  ],
+  "total": 4,
+  "matches": [
+   {
+    "id": "bff2fb82-d85d-46c0-8781-6def9fcef631",
+    "title": "mcbutters--adopted!",
+    "indexed_on": "2020-04-25T01:12:27.252061Z",
+    "foreign_landing_url": "https://www.flickr.com/photos/38791980@N08/3709174073",
+    "url": "https://live.staticflickr.com/2482/3709174073_92e19b503e_b.jpg",
+    "creator": "outlier dogs",
+    "creator_url": "https://www.flickr.com/photos/38791980@N08",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "provider": "flickr",
+    "source": "flickr",
+    "category": null,
+    "filesize": null,
+    "filetype": null,
+    "tags": [
+     {
+      "name": "adoptabledog",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "corgijackrussellterriermix",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "louisvilleky",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "metroanimalservices",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "adorable",
+      "accuracy": 0.96798,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "animal",
+      "accuracy": 0.99362,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "beagle",
+      "accuracy": 0.95969,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "breed",
+      "accuracy": 0.95424,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "canine",
+      "accuracy": 0.99838,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "collar",
+      "accuracy": 0.92949,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "cute",
+      "accuracy": 0.99473,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "dog",
+      "accuracy": 0.99972,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "domestic",
+      "accuracy": 0.97838,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "funny",
+      "accuracy": 0.9724,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "fur",
+      "accuracy": 0.96145,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "little",
+      "accuracy": 0.96787,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "looking",
+      "accuracy": 0.95716,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "mammal",
+      "accuracy": 0.99732,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "pet",
+      "accuracy": 0.99635,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "portrait",
+      "accuracy": 0.98208,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "puppy",
+      "accuracy": 0.98853,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "purebred",
+      "accuracy": 0.94445,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "sit",
+      "accuracy": 0.95998,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "terrier",
+      "accuracy": 0.96873,
+      "unstable__provider": "clarifai"
+     }
+    ],
+    "attribution": "\"mcbutters--adopted!\" by outlier dogs is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
+    "fields_matched": [
+     "description",
+     "tags.name"
+    ],
+    "mature": false,
+    "height": 996,
+    "width": 1024,
+    "thumbnail": "https://api.openverse.org/v1/images/bff2fb82-d85d-46c0-8781-6def9fcef631/thumb/",
+    "detail_url": "https://api.openverse.org/v1/images/bff2fb82-d85d-46c0-8781-6def9fcef631/",
+    "related_url": "https://api.openverse.org/v1/images/bff2fb82-d85d-46c0-8781-6def9fcef631/related/",
+    "unstable__sensitivity": []
+   },
+   {
+    "id": "cfe270c2-ec79-4062-856a-6ca472e3ed90",
+    "title": "mcbutters--adopted!",
+    "indexed_on": "2016-11-16T23:47:06.773544Z",
+    "foreign_landing_url": "https://www.flickr.com/photos/38791980@N08/3709987430",
+    "url": "https://live.staticflickr.com/3421/3709987430_4729d9e446_b.jpg",
+    "creator": "outlier dogs",
+    "creator_url": "https://www.flickr.com/photos/38791980@N08",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "provider": "flickr",
+    "source": "flickr",
+    "category": null,
+    "filesize": 520291,
+    "filetype": null,
+    "tags": [
+     {
+      "name": "adoptabledog",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "corgijackrussellterriermix",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "louisvilleky",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "metroanimalservices",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "adorable",
+      "accuracy": 0.97589,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "animal",
+      "accuracy": 0.9933,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "beagle",
+      "accuracy": 0.98944,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "breed",
+      "accuracy": 0.97382,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "canine",
+      "accuracy": 0.99963,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "cute",
+      "accuracy": 0.99552,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "dog",
+      "accuracy": 0.99996,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "domestic",
+      "accuracy": 0.98049,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "hound",
+      "accuracy": 0.93567,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "little",
+      "accuracy": 0.9519,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "looking",
+      "accuracy": 0.93565,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "mammal",
+      "accuracy": 0.9989,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "pedigree",
+      "accuracy": 0.97301,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "pet",
+      "accuracy": 0.99944,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "portrait",
+      "accuracy": 0.98685,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "puppy",
+      "accuracy": 0.99721,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "purebred",
+      "accuracy": 0.97887,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "sit",
+      "accuracy": 0.96724,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "terrier",
+      "accuracy": 0.97522,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "whelp",
+      "accuracy": 0.95547,
+      "unstable__provider": "clarifai"
+     }
+    ],
+    "attribution": "\"mcbutters--adopted!\" by outlier dogs is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
+    "fields_matched": [
+     "description",
+     "tags.name"
+    ],
+    "mature": false,
+    "height": 1024,
+    "width": 955,
+    "thumbnail": "https://api.openverse.org/v1/images/cfe270c2-ec79-4062-856a-6ca472e3ed90/thumb/",
+    "detail_url": "https://api.openverse.org/v1/images/cfe270c2-ec79-4062-856a-6ca472e3ed90/",
+    "related_url": "https://api.openverse.org/v1/images/cfe270c2-ec79-4062-856a-6ca472e3ed90/related/",
+    "unstable__sensitivity": []
+   }
+  ]
+ },
+ {
+  "pair": [
+   "poodle",
+   "chihuahua"
+  ],
+  "total": 7,
+  "matches": [
+   {
+    "id": "8f9c5358-a5ad-4266-a9cd-590b8b7f9e03",
+    "title": "I told her to stand like that!",
+    "indexed_on": "2016-11-17T05:47:04.026786Z",
+    "foreign_landing_url": "https://www.flickr.com/photos/13907834@N00/4946228260",
+    "url": "https://live.staticflickr.com/4137/4946228260_cca70cf4e8_b.jpg",
+    "creator": "MSVG",
+    "creator_url": "https://www.flickr.com/photos/13907834@N00",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "provider": "flickr",
+    "source": "flickr",
+    "category": null,
+    "filesize": 725939,
+    "filetype": null,
+    "tags": [
+     {
+      "name": "bell",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "canada",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "canine",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "canines",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "chihuahua",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "dog",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "dogs",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "mix",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "ontario",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "poodle",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "pup",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "puppies",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "puppy",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "pups",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "taco",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "toronto",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "animal",
+      "accuracy": 0.96641,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "canine",
+      "accuracy": 0.9526,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "cute",
+      "accuracy": 0.93363,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "dog",
+      "accuracy": 0.98916,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "mammal",
+      "accuracy": 0.99207,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "one",
+      "accuracy": 0.92322,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "pet",
+      "accuracy": 0.95978,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "portrait",
+      "accuracy": 0.90136,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "puppy",
+      "accuracy": 0.91901,
+      "unstable__provider": "clarifai"
+     }
+    ],
+    "attribution": "\"I told her to stand like that!\" by MSVG is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
+    "fields_matched": [
+     "tags.name"
+    ],
+    "mature": false,
+    "height": 768,
+    "width": 1024,
+    "thumbnail": "https://api.openverse.org/v1/images/8f9c5358-a5ad-4266-a9cd-590b8b7f9e03/thumb/",
+    "detail_url": "https://api.openverse.org/v1/images/8f9c5358-a5ad-4266-a9cd-590b8b7f9e03/",
+    "related_url": "https://api.openverse.org/v1/images/8f9c5358-a5ad-4266-a9cd-590b8b7f9e03/related/",
+    "unstable__sensitivity": []
+   },
+   {
+    "id": "43fb6ea5-8a34-4859-ba85-6b87e3fa9446",
+    "title": "Frightened Little Guys!",
+    "indexed_on": "2016-11-16T21:10:33.637801Z",
+    "foreign_landing_url": "https://www.flickr.com/photos/13907834@N00/4945637301",
+    "url": "https://live.staticflickr.com/4107/4945637301_0263fc3c9d_b.jpg",
+    "creator": "MSVG",
+    "creator_url": "https://www.flickr.com/photos/13907834@N00",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "provider": "flickr",
+    "source": "flickr",
+    "category": null,
+    "filesize": null,
+    "filetype": null,
+    "tags": [
+     {
+      "name": "bell",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "boy",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "canada",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "canine",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "canines",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "chihuahua",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "dog",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "dogs",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "mix",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "ontario",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "poodle",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "pup",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "puppies",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "puppy",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "pups",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "taco",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "toronto",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "adorable",
+      "accuracy": 0.91184,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "animal",
+      "accuracy": 0.97334,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "canine",
+      "accuracy": 0.95461,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "cute",
+      "accuracy": 0.98213,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "dog",
+      "accuracy": 0.988,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "fur",
+      "accuracy": 0.90619,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "little",
+      "accuracy": 0.97958,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "mammal",
+      "accuracy": 0.97582,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "pet",
+      "accuracy": 0.98124,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "portrait",
+      "accuracy": 0.95497,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "puppy",
+      "accuracy": 0.96286,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "young",
+      "accuracy": 0.9488,
+      "unstable__provider": "clarifai"
+     }
+    ],
+    "attribution": "\"Frightened Little Guys!\" by MSVG is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
+    "fields_matched": [
+     "tags.name"
+    ],
+    "mature": false,
+    "height": 768,
+    "width": 1024,
+    "thumbnail": "https://api.openverse.org/v1/images/43fb6ea5-8a34-4859-ba85-6b87e3fa9446/thumb/",
+    "detail_url": "https://api.openverse.org/v1/images/43fb6ea5-8a34-4859-ba85-6b87e3fa9446/",
+    "related_url": "https://api.openverse.org/v1/images/43fb6ea5-8a34-4859-ba85-6b87e3fa9446/related/",
+    "unstable__sensitivity": []
+   },
+   {
+    "id": "133ddac6-d0fc-48b6-97c9-767a259c7111",
+    "title": "Under the Watchful Eye",
+    "indexed_on": "2020-04-22T11:28:36.479027Z",
+    "foreign_landing_url": "https://www.flickr.com/photos/13907834@N00/4945649611",
+    "url": "https://live.staticflickr.com/4109/4945649611_b29c045a5a_b.jpg",
+    "creator": "MSVG",
+    "creator_url": "https://www.flickr.com/photos/13907834@N00",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "provider": "flickr",
+    "source": "flickr",
+    "category": null,
+    "filesize": null,
+    "filetype": null,
+    "tags": [
+     {
+      "name": "bell",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "canada",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "canine",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "canines",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "chihuahua",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "dog",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "dogs",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "mix",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "ontario",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "poodle",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "pup",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "puppies",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "puppy",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "pups",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "taco",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "toronto",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     }
+    ],
+    "attribution": "\"Under the Watchful Eye\" by MSVG is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
+    "fields_matched": [
+     "tags.name"
+    ],
+    "mature": false,
+    "height": 768,
+    "width": 1024,
+    "thumbnail": "https://api.openverse.org/v1/images/133ddac6-d0fc-48b6-97c9-767a259c7111/thumb/",
+    "detail_url": "https://api.openverse.org/v1/images/133ddac6-d0fc-48b6-97c9-767a259c7111/",
+    "related_url": "https://api.openverse.org/v1/images/133ddac6-d0fc-48b6-97c9-767a259c7111/related/",
+    "unstable__sensitivity": []
+   },
+   {
+    "id": "53907448-48a0-4e5c-8bba-8bd172fdb279",
+    "title": "Grounded!",
+    "indexed_on": "2016-11-16T21:14:04.405443Z",
+    "foreign_landing_url": "https://www.flickr.com/photos/13907834@N00/4945646227",
+    "url": "https://live.staticflickr.com/4083/4945646227_6cab8ec9ab_b.jpg",
+    "creator": "MSVG",
+    "creator_url": "https://www.flickr.com/photos/13907834@N00",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "provider": "flickr",
+    "source": "flickr",
+    "category": null,
+    "filesize": null,
+    "filetype": null,
+    "tags": [
+     {
+      "name": "bell",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "canada",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "canine",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "canines",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "chihuahua",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "dog",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "dogs",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "mix",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "ontario",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "poodle",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "pup",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "puppies",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "puppy",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "pups",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "taco",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "toronto",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "adult",
+      "accuracy": 0.92546,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "child",
+      "accuracy": 0.92981,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "mammal",
+      "accuracy": 0.90324,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "one",
+      "accuracy": 0.97145,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "people",
+      "accuracy": 0.9645,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "portrait",
+      "accuracy": 0.90499,
+      "unstable__provider": "clarifai"
+     }
+    ],
+    "attribution": "\"Grounded!\" by MSVG is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
+    "fields_matched": [
+     "tags.name"
+    ],
+    "mature": false,
+    "height": 768,
+    "width": 1024,
+    "thumbnail": "https://api.openverse.org/v1/images/53907448-48a0-4e5c-8bba-8bd172fdb279/thumb/",
+    "detail_url": "https://api.openverse.org/v1/images/53907448-48a0-4e5c-8bba-8bd172fdb279/",
+    "related_url": "https://api.openverse.org/v1/images/53907448-48a0-4e5c-8bba-8bd172fdb279/related/",
+    "unstable__sensitivity": []
+   }
+  ]
+ },
+ {
+  "pair": [
+   "beagle",
+   "boxer"
+  ],
+  "total": 3,
+  "matches": [
+   {
+    "id": "58172950-6e54-4207-9070-ed828dafc26c",
+    "title": "Guess what? I'm a Boxer/Beagle mix!",
+    "indexed_on": "2020-04-28T10:09:33.157421Z",
+    "foreign_landing_url": "https://www.flickr.com/photos/28170919@N06/2631193069",
+    "url": "https://live.staticflickr.com/3261/2631193069_d2b5633e09_b.jpg",
+    "creator": "Save Piper",
+    "creator_url": "https://www.flickr.com/photos/28170919@N06",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "provider": "flickr",
+    "source": "flickr",
+    "category": null,
+    "filesize": null,
+    "filetype": null,
+    "tags": [
+     {
+      "name": "cute",
+      "accuracy": 0.94479,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "mammal",
+      "accuracy": 0.98838,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "animal",
+      "accuracy": 0.96704,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "beagle",
+      "accuracy": 0.90402,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "dog",
+      "accuracy": 0.99022,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "pet",
+      "accuracy": 0.97523,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "grass",
+      "accuracy": 0.96097,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "puppy",
+      "accuracy": 0.91825,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "canine",
+      "accuracy": 0.96702,
+      "unstable__provider": "clarifai"
+     }
+    ],
+    "attribution": "\"Guess what? I'm a Boxer/Beagle mix!\" by Save Piper is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
+    "fields_matched": [
+     "description",
+     "title",
+     "tags.name"
+    ],
+    "mature": false,
+    "height": 768,
+    "width": 1024,
+    "thumbnail": "https://api.openverse.org/v1/images/58172950-6e54-4207-9070-ed828dafc26c/thumb/",
+    "detail_url": "https://api.openverse.org/v1/images/58172950-6e54-4207-9070-ed828dafc26c/",
+    "related_url": "https://api.openverse.org/v1/images/58172950-6e54-4207-9070-ed828dafc26c/related/",
+    "unstable__sensitivity": []
+   }
+  ]
+ },
+ {
+  "pair": [
+   "poodle",
+   "corgi"
+  ],
+  "total": 0,
+  "matches": []
+ },
+ {
+  "pair": [
+   "poodle",
+   "dachshund"
+  ],
+  "total": 21,
+  "matches": [
+   {
+    "id": "32eb1c13-8449-42e1-996d-129b8e012a22",
+    "title": "Juno the pup",
+    "indexed_on": "2020-04-12T08:26:24.705461Z",
+    "foreign_landing_url": "https://www.flickr.com/photos/27117620@N06/7239282182",
+    "url": "https://live.staticflickr.com/7102/7239282182_7a84b5d834_b.jpg",
+    "creator": "Ray Larabie",
+    "creator_url": "https://www.flickr.com/photos/27117620@N06",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "provider": "flickr",
+    "source": "flickr",
+    "category": null,
+    "filesize": null,
+    "filetype": null,
+    "tags": [
+     {
+      "name": "dachshund",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "dog",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "doodle",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "doxiepoo",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "japan",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "miniature",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "mix",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "nagoya",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "poodle",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "puppy",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "adorable",
+      "accuracy": 0.9534,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "animal",
+      "accuracy": 0.95478,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "canine",
+      "accuracy": 0.97953,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "cute",
+      "accuracy": 0.98945,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "dog",
+      "accuracy": 0.99131,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "domestic",
+      "accuracy": 0.98423,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "downy",
+      "accuracy": 0.92539,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "family",
+      "accuracy": 0.93624,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "funny",
+      "accuracy": 0.95996,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "fur",
+      "accuracy": 0.95483,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "little",
+      "accuracy": 0.98175,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "mammal",
+      "accuracy": 0.97997,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "one",
+      "accuracy": 0.90541,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "pet",
+      "accuracy": 0.99141,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "portrait",
+      "accuracy": 0.94465,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "puppy",
+      "accuracy": 0.97096,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "sit",
+      "accuracy": 0.96732,
+      "unstable__provider": "clarifai"
+     }
+    ],
+    "attribution": "\"Juno the pup\" by Ray Larabie is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
+    "fields_matched": [
+     "description",
+     "tags.name"
+    ],
+    "mature": false,
+    "height": 768,
+    "width": 1024,
+    "thumbnail": "https://api.openverse.org/v1/images/32eb1c13-8449-42e1-996d-129b8e012a22/thumb/",
+    "detail_url": "https://api.openverse.org/v1/images/32eb1c13-8449-42e1-996d-129b8e012a22/",
+    "related_url": "https://api.openverse.org/v1/images/32eb1c13-8449-42e1-996d-129b8e012a22/related/",
+    "unstable__sensitivity": []
+   },
+   {
+    "id": "2c6f116a-c6f0-422a-b647-aadf51206268",
+    "title": "Juno the pup",
+    "indexed_on": "2016-11-17T01:01:52.218671Z",
+    "foreign_landing_url": "https://www.flickr.com/photos/27117620@N06/7239282352",
+    "url": "https://live.staticflickr.com/7218/7239282352_41e5c9df12_b.jpg",
+    "creator": "Ray Larabie",
+    "creator_url": "https://www.flickr.com/photos/27117620@N06",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "provider": "flickr",
+    "source": "flickr",
+    "category": null,
+    "filesize": 531338,
+    "filetype": null,
+    "tags": [
+     {
+      "name": "dachshund",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "dog",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "doodle",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "doxiepoo",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "japan",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "miniature",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "mix",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "nagoya",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "poodle",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "puppy",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "adorable",
+      "accuracy": 0.96826,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "animal",
+      "accuracy": 0.97657,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "breed",
+      "accuracy": 0.93748,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "canine",
+      "accuracy": 0.9929,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "cute",
+      "accuracy": 0.99464,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "dog",
+      "accuracy": 0.99501,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "domestic",
+      "accuracy": 0.96752,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "downy",
+      "accuracy": 0.94026,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "funny",
+      "accuracy": 0.94042,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "fur",
+      "accuracy": 0.97668,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "little",
+      "accuracy": 0.98031,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "mammal",
+      "accuracy": 0.99433,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "miniature",
+      "accuracy": 0.91953,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "one",
+      "accuracy": 0.94385,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "pet",
+      "accuracy": 0.99499,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "portrait",
+      "accuracy": 0.97109,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "puppy",
+      "accuracy": 0.98566,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "sit",
+      "accuracy": 0.96452,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "whelp",
+      "accuracy": 0.93466,
+      "unstable__provider": "clarifai"
+     }
+    ],
+    "attribution": "\"Juno the pup\" by Ray Larabie is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
+    "fields_matched": [
+     "description",
+     "tags.name"
+    ],
+    "mature": false,
+    "height": 768,
+    "width": 1024,
+    "thumbnail": "https://api.openverse.org/v1/images/2c6f116a-c6f0-422a-b647-aadf51206268/thumb/",
+    "detail_url": "https://api.openverse.org/v1/images/2c6f116a-c6f0-422a-b647-aadf51206268/",
+    "related_url": "https://api.openverse.org/v1/images/2c6f116a-c6f0-422a-b647-aadf51206268/related/",
+    "unstable__sensitivity": []
+   },
+   {
+    "id": "c4466857-7946-42dc-88c4-a710e69ba9ba",
+    "title": "Juno the pup",
+    "indexed_on": "2020-04-12T08:26:24.705461Z",
+    "foreign_landing_url": "https://www.flickr.com/photos/27117620@N06/7239281920",
+    "url": "https://live.staticflickr.com/7224/7239281920_4b19c39803_b.jpg",
+    "creator": "Ray Larabie",
+    "creator_url": "https://www.flickr.com/photos/27117620@N06",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "provider": "flickr",
+    "source": "flickr",
+    "category": null,
+    "filesize": null,
+    "filetype": null,
+    "tags": [
+     {
+      "name": "dachshund",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "dog",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "doodle",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "doxiepoo",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "japan",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "miniature",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "mix",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "nagoya",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "poodle",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "puppy",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     }
+    ],
+    "attribution": "\"Juno the pup\" by Ray Larabie is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
+    "fields_matched": [
+     "description",
+     "tags.name"
+    ],
+    "mature": false,
+    "height": 1024,
+    "width": 768,
+    "thumbnail": "https://api.openverse.org/v1/images/c4466857-7946-42dc-88c4-a710e69ba9ba/thumb/",
+    "detail_url": "https://api.openverse.org/v1/images/c4466857-7946-42dc-88c4-a710e69ba9ba/",
+    "related_url": "https://api.openverse.org/v1/images/c4466857-7946-42dc-88c4-a710e69ba9ba/related/",
+    "unstable__sensitivity": []
+   },
+   {
+    "id": "eb4b3fea-d74d-4846-8182-7cebadf381ac",
+    "title": "Juno the pup",
+    "indexed_on": "2020-04-12T08:26:24.705461Z",
+    "foreign_landing_url": "https://www.flickr.com/photos/27117620@N06/7239281610",
+    "url": "https://live.staticflickr.com/7098/7239281610_59d709ee4a_b.jpg",
+    "creator": "Ray Larabie",
+    "creator_url": "https://www.flickr.com/photos/27117620@N06",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "provider": "flickr",
+    "source": "flickr",
+    "category": null,
+    "filesize": null,
+    "filetype": null,
+    "tags": [
+     {
+      "name": "dachshund",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "dog",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "doodle",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "doxiepoo",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "japan",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "miniature",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "mix",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "nagoya",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "poodle",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "puppy",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     }
+    ],
+    "attribution": "\"Juno the pup\" by Ray Larabie is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
+    "fields_matched": [
+     "description",
+     "tags.name"
+    ],
+    "mature": false,
+    "height": 768,
+    "width": 1024,
+    "thumbnail": "https://api.openverse.org/v1/images/eb4b3fea-d74d-4846-8182-7cebadf381ac/thumb/",
+    "detail_url": "https://api.openverse.org/v1/images/eb4b3fea-d74d-4846-8182-7cebadf381ac/",
+    "related_url": "https://api.openverse.org/v1/images/eb4b3fea-d74d-4846-8182-7cebadf381ac/related/",
+    "unstable__sensitivity": []
+   },
+   {
+    "id": "78344e49-b328-44b3-99b9-fa079f5e7cac",
+    "title": "Juno the pup",
+    "indexed_on": "2020-04-12T08:26:24.705461Z",
+    "foreign_landing_url": "https://www.flickr.com/photos/27117620@N06/7239281314",
+    "url": "https://live.staticflickr.com/7074/7239281314_fce4772563_b.jpg",
+    "creator": "Ray Larabie",
+    "creator_url": "https://www.flickr.com/photos/27117620@N06",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "provider": "flickr",
+    "source": "flickr",
+    "category": null,
+    "filesize": null,
+    "filetype": null,
+    "tags": [
+     {
+      "name": "dachshund",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "dog",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "doodle",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "doxiepoo",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "japan",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "miniature",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "mix",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "nagoya",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "poodle",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "puppy",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "adult",
+      "accuracy": 0.95918,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "business",
+      "accuracy": 0.90882,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "indoors",
+      "accuracy": 0.97135,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "man",
+      "accuracy": 0.93661,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "one",
+      "accuracy": 0.90585,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "people",
+      "accuracy": 0.97804,
+      "unstable__provider": "clarifai"
+     },
+     {
+      "name": "woman",
+      "accuracy": 0.96428,
+      "unstable__provider": "clarifai"
+     }
+    ],
+    "attribution": "\"Juno the pup\" by Ray Larabie is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
+    "fields_matched": [
+     "description",
+     "tags.name"
+    ],
+    "mature": false,
+    "height": 768,
+    "width": 1024,
+    "thumbnail": "https://api.openverse.org/v1/images/78344e49-b328-44b3-99b9-fa079f5e7cac/thumb/",
+    "detail_url": "https://api.openverse.org/v1/images/78344e49-b328-44b3-99b9-fa079f5e7cac/",
+    "related_url": "https://api.openverse.org/v1/images/78344e49-b328-44b3-99b9-fa079f5e7cac/related/",
+    "unstable__sensitivity": []
+   },
+   {
+    "id": "d9217c7c-6887-4565-b1c7-6a014c5a9330",
+    "title": "2011 05 21 juno (5)",
+    "indexed_on": "2018-11-08T17:31:32.467511Z",
+    "foreign_landing_url": "https://www.flickr.com/photos/27117620@N06/7239282584",
+    "url": "https://live.staticflickr.com/7222/7239282584_099d629e86_b.jpg",
+    "creator": "Ray Larabie",
+    "creator_url": "https://www.flickr.com/photos/27117620@N06",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "provider": "flickr",
+    "source": "flickr",
+    "category": null,
+    "filesize": null,
+    "filetype": null,
+    "tags": [
+     {
+      "name": "dachshund",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "dog",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "doodle",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "doxiepoo",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "japan",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "miniature",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "mix",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "nagoya",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "poodle",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "puppy",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     }
+    ],
+    "attribution": "\"2011 05 21 juno (5)\" by Ray Larabie is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
+    "fields_matched": [
+     "tags.name"
+    ],
+    "mature": false,
+    "height": 767,
+    "width": 1024,
+    "thumbnail": "https://api.openverse.org/v1/images/d9217c7c-6887-4565-b1c7-6a014c5a9330/thumb/",
+    "detail_url": "https://api.openverse.org/v1/images/d9217c7c-6887-4565-b1c7-6a014c5a9330/",
+    "related_url": "https://api.openverse.org/v1/images/d9217c7c-6887-4565-b1c7-6a014c5a9330/related/",
+    "unstable__sensitivity": []
+   },
+   {
+    "id": "d40aa7e5-7416-4404-ba71-e6a61d1a5921",
+    "title": "2011 05 21 juno (2)",
+    "indexed_on": "2020-04-12T08:26:24.705461Z",
+    "foreign_landing_url": "https://www.flickr.com/photos/27117620@N06/7239282776",
+    "url": "https://live.staticflickr.com/7098/7239282776_b11cfb9541_b.jpg",
+    "creator": "Ray Larabie",
+    "creator_url": "https://www.flickr.com/photos/27117620@N06",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "provider": "flickr",
+    "source": "flickr",
+    "category": null,
+    "filesize": null,
+    "filetype": null,
+    "tags": [
+     {
+      "name": "dachshund",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "dog",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "doodle",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "doxiepoo",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "japan",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "miniature",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "mix",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "nagoya",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "poodle",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     },
+     {
+      "name": "puppy",
+      "accuracy": null,
+      "unstable__provider": "flickr"
+     }
+    ],
+    "attribution": "\"2011 05 21 juno (2)\" by Ray Larabie is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
+    "fields_matched": [
+     "tags.name"
+    ],
+    "mature": false,
+    "height": 768,
+    "width": 1024,
+    "thumbnail": "https://api.openverse.org/v1/images/d40aa7e5-7416-4404-ba71-e6a61d1a5921/thumb/",
+    "detail_url": "https://api.openverse.org/v1/images/d40aa7e5-7416-4404-ba71-e6a61d1a5921/",
+    "related_url": "https://api.openverse.org/v1/images/d40aa7e5-7416-4404-ba71-e6a61d1a5921/related/",
+    "unstable__sensitivity": []
+   }
+  ]
+ },
+ {
+  "pair": [
+   "pug",
+   "briard"
+  ],
+  "total": 0,
+  "matches": []
+ },
+ {
+  "pair": [
+   "labrador",
+   "otterhound"
+  ],
+  "total": 0,
+  "matches": []
+ }
+]
