@@ -2532,5 +2532,145 @@
   "license": "CC BY 2.0",
   "license_url": "https://creativecommons.org/licenses/by/2.0/",
   "source": "https://www.flickr.com/photos/23957873@N07/3222563287"
+ },
+ {
+  "key": "04d171e0-c09c-4fb4-a2b6-684c0b42daab",
+  "pair": "Lhasa Apso x Shih Tzu",
+  "file": "data/reviewthumbs/04d171e0-c09c-4fb4-a2b6-684c0b42daab.jpg",
+  "focus": [
+   0.5,
+   0.4,
+   1
+  ],
+  "artist": "Pannlann",
+  "license": "CC BY-NC-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+  "source": "https://www.flickr.com/photos/63123287@N08/34228351611"
+ },
+ {
+  "key": "3d24fe79-a65d-418e-98dc-e2e031f9c7ea",
+  "pair": "Maltese x Miniature Schnauzer",
+  "file": "data/reviewthumbs/3d24fe79-a65d-418e-98dc-e2e031f9c7ea.jpg",
+  "focus": [
+   0.4,
+   0.5,
+   1
+  ],
+  "artist": "LToTheYnn",
+  "license": "CC BY-NC-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+  "source": "https://www.flickr.com/photos/18578349@N02/6645214115"
+ },
+ {
+  "key": "19f890f1-3543-4952-97a7-090ef234e1d2",
+  "pair": "Maltese x Russell Terrier",
+  "file": "data/reviewthumbs/19f890f1-3543-4952-97a7-090ef234e1d2.jpg",
+  "focus": [
+   0.5,
+   0.4,
+   1
+  ],
+  "artist": "Pannlann",
+  "license": "CC BY-NC-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+  "source": "https://www.flickr.com/photos/63123287@N08/33095001612"
+ },
+ {
+  "key": "d7ef0361-8cc0-4c79-8aa4-708af2bf4a4b",
+  "pair": "Pekingese x Pomeranian",
+  "file": "data/reviewthumbs/d7ef0361-8cc0-4c79-8aa4-708af2bf4a4b.jpg",
+  "focus": [
+   0.5,
+   0.5,
+   1
+  ],
+  "artist": "Dillon K. Hoops",
+  "license": "CC BY-NC 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc/2.0/",
+  "source": "https://www.flickr.com/photos/22824486@N00/1337785595"
+ },
+ {
+  "key": "3433ca18-dcbe-417b-b85d-f659a921f0e0",
+  "pair": "Pekingese x Pomeranian",
+  "file": "data/reviewthumbs/3433ca18-dcbe-417b-b85d-f659a921f0e0.jpg",
+  "focus": [
+   0.5,
+   0.5,
+   1
+  ],
+  "artist": "Dillon K. Hoops",
+  "license": "CC BY-NC 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc/2.0/",
+  "source": "https://www.flickr.com/photos/22824486@N00/1337812527"
+ },
+ {
+  "key": "0f2384b8-035f-4730-a02e-0256d3dc6d52",
+  "pair": "Bichon Frise x Maltese",
+  "file": "data/reviewthumbs/0f2384b8-035f-4730-a02e-0256d3dc6d52.jpg",
+  "focus": [
+   0.5,
+   0.4,
+   1
+  ],
+  "artist": "Pannlann",
+  "license": "CC BY-NC-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+  "source": "https://www.flickr.com/photos/63123287@N08/33238060874"
+ },
+ {
+  "key": "31ff6b85-aa1c-45da-a383-0747e6081e4d",
+  "pair": "Dachshund x Yorkshire Terrier",
+  "file": "data/reviewthumbs/31ff6b85-aa1c-45da-a383-0747e6081e4d.jpg",
+  "focus": [
+   0.5,
+   0.4,
+   1
+  ],
+  "artist": "Lost Cheese",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/45034164@N00/7274286906"
+ },
+ {
+  "key": "fd987a8c-dd61-4eb9-97f3-b8d5dedb32a5",
+  "pair": "Labrador Retriever x Staffordshire Bull Terrier",
+  "file": "data/reviewthumbs/fd987a8c-dd61-4eb9-97f3-b8d5dedb32a5.jpg",
+  "focus": [
+   0.4,
+   0.5,
+   1
+  ],
+  "artist": "charles.clout",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/126038263@N03/15279105956"
+ },
+ {
+  "key": "e671ec1f-60f3-4218-91e5-9345be0c266f",
+  "pair": "Maltese x Pekingese",
+  "file": "data/reviewthumbs/e671ec1f-60f3-4218-91e5-9345be0c266f.jpg",
+  "focus": [
+   0.5,
+   0.4,
+   1
+  ],
+  "artist": "Pannlann",
+  "license": "CC BY-NC-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+  "source": "https://www.flickr.com/photos/63123287@N08/35469035992"
+ },
+ {
+  "key": "bc0c1d23-0027-48f9-b1c1-72e0dc8f2218",
+  "pair": "Pomeranian x Poodle",
+  "file": "data/reviewthumbs/bc0c1d23-0027-48f9-b1c1-72e0dc8f2218.jpg",
+  "focus": [
+   0.2,
+   0.5,
+   1
+  ],
+  "artist": "txbowen",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/99317333@N00/56472600"
  }
 ]
