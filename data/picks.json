@@ -2938,5 +2938,117 @@
   "license": "CC BY-NC 2.0",
   "license_url": "https://creativecommons.org/licenses/by-nc/2.0/",
   "source": "https://www.flickr.com/photos/78649802@N03/7252373832"
+ },
+ {
+  "key": "e234974c-4f27-486b-a6f8-cb9258a49067",
+  "pair": "Beagle x Chow Chow",
+  "file": "data/reviewthumbs/e234974c-4f27-486b-a6f8-cb9258a49067.jpg",
+  "focus": [
+   0.5,
+   0.5,
+   1
+  ],
+  "artist": "Diana Beideman",
+  "license": "CC BY-NC-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+  "source": "https://www.flickr.com/photos/9199627@N07/2044317475"
+ },
+ {
+  "key": "48a99026-dbb0-4843-ae85-54138b2f0918",
+  "pair": "Beagle x Pit Bull",
+  "file": "data/reviewthumbs/48a99026-dbb0-4843-ae85-54138b2f0918.jpg",
+  "focus": [
+   0.5,
+   0.4,
+   1
+  ],
+  "artist": "Richmond SPCA",
+  "license": "CC BY-NC 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc/2.0/",
+  "source": "https://www.flickr.com/photos/37575445@N05/8145432105"
+ },
+ {
+  "key": "9f133499-52a9-4cbd-b2d0-758372ea4297",
+  "pair": "Border Collie x Golden Retriever",
+  "file": "data/reviewthumbs/9f133499-52a9-4cbd-b2d0-758372ea4297.jpg",
+  "focus": [
+   0.5,
+   0.5,
+   1
+  ],
+  "artist": "kennykunie",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/26535752@N08/25220325783"
+ },
+ {
+  "key": "eace2f05-77d8-43ce-ad0d-ad016d704e29",
+  "pair": "Border Collie x Golden Retriever",
+  "file": "data/reviewthumbs/eace2f05-77d8-43ce-ad0d-ad016d704e29.jpg",
+  "focus": [
+   0.3,
+   0.5,
+   1
+  ],
+  "artist": "ms sherwood",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/7616588@N04/3561260613"
+ },
+ {
+  "key": "9ac7a2f2-f87e-45b0-82a5-ea1ff5d5f6bf",
+  "pair": "Border Collie x Pointer",
+  "file": "data/reviewthumbs/9ac7a2f2-f87e-45b0-82a5-ea1ff5d5f6bf.jpg",
+  "focus": [
+   0.65,
+   0.2,
+   1.5
+  ],
+  "artist": "bullcitydogs",
+  "license": "CC BY-NC 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc/2.0/",
+  "source": "https://www.flickr.com/photos/27369307@N07/8187086396"
+ },
+ {
+  "key": "ae86e5d8-7d17-4023-a584-ca32d6028abe",
+  "pair": "Border Collie x Staffordshire Bull Terrier",
+  "file": "data/reviewthumbs/ae86e5d8-7d17-4023-a584-ca32d6028abe.jpg",
+  "focus": [
+   0.5,
+   0.7,
+   1
+  ],
+  "artist": "bobzee666",
+  "license": "CC BY-NC-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+  "source": "https://www.flickr.com/photos/69105772@N03/6427890081"
+ },
+ {
+  "key": "62c6147a-632b-453d-9a81-b403ab4b3b01",
+  "pair": "Boston Terrier x Chihuahua",
+  "file": "data/reviewthumbs/62c6147a-632b-453d-9a81-b403ab4b3b01.jpg",
+  "focus": [
+   0.5,
+   0.75,
+   1
+  ],
+  "artist": "gosdin",
+  "license": "CC BY-NC-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+  "source": "https://www.flickr.com/photos/123478208@N03/39917728662"
+ },
+ {
+  "key": "7db10894-e686-4ba3-a636-f946554cb59f",
+  "pair": "Boston Terrier x Chinese Shar-Pei",
+  "file": "data/reviewthumbs/7db10894-e686-4ba3-a636-f946554cb59f.jpg",
+  "focus": [
+   0.5,
+   0.4,
+   1.2
+  ],
+  "artist": "fortinbras",
+  "license": "CC BY-NC-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+  "source": "https://www.flickr.com/photos/82568321@N00/7288698740"
  }
 ]
