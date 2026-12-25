@@ -23,7 +23,7 @@ def crop(f,foc,s):
     return im.resize((s,s),Image.LANCZOS,(x,y,x+k,y+k))
 if __name__=="__main__":
     B=sorted(json.load(open("data/breeds.json")),key=lambda b:b["name"].replace("ö","o"))
-    cr=lambda r:dict(artist=" ".join((r.get("artist") or "Unknown").split())[:160],license=r["license"],licenseUrl=r.get("license_url"),source=r["source"])
+    cr=lambda r:dict(artist=" ".join((r.get("artist") or "Unknown").split())[:160],license=r["license"],licenseUrl=r.get("license_url"),source=r["source"],**({"note":r["note"]} if r.get("note") else {}))
     R={r["id"]:r for r in json.load(open("data/mix_candidates.json"))}
     SHOW=int(os.environ.get("BREEDS","45"));KEEP={"Pit Bull"}
     # photo lists per pair: hand-picked Wikimedia set first, then later reviewed picks
@@ -31,6 +31,8 @@ if __name__=="__main__":
     for D in(MIX,ALT):
         for i,f in D.items(): V.setdefault(R[i]["pair"],[]).append((f"data/mixthumbs/{i}.jpg",f,cr(R[i])))
     for p in json.load(open("data/picks.json")): V.setdefault(p["pair"],[]).append((p["file"],tuple(p["focus"]),cr(p)))
+    # exact two-breed photos always come before third-breed or best-guess ones
+    for v in V.values(): v.sort(key=lambda x:(bool(x[2].get("note",{}).get("guess")),bool(x[2].get("note"))))
     # Fullest set: repeatedly drop the breed with the fewest remaining mixes; the last survivors come first.
     left={b["name"] for b in B};E=[set(p.split(" x ")) for p in V];out=[]
     while left:

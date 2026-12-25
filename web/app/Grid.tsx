@@ -350,7 +350,12 @@ export default function Grid({ data }: { data: GridData }) {
             <div className="body">
               <h2 id="mix-title">{pure ? A.name : <>{A.name} <i>×</i> {B.name}</>}</h2>
               {!pure && !mix && <p>These are the two parent breeds. We haven’t found a photo of this mix yet.</p>}
-              {mix && <p>Identified as this mix by the photo’s source.</p>}
+              {mix && (
+                <p>
+                  {mix.note?.guess ? "Best guess by the photo’s source, not confirmed." : "Identified as this mix by the photo’s source."}
+                  {!!mix.note?.also.length && ` Also part ${mix.note.also.join(" and ")}.`}
+                </p>
+              )}
               {mix ? <CreditLine of={mix} /> : pure ? <CreditLine of={A} /> : (
                 <><CreditLine of={A} label={A.name} /><CreditLine of={B} label={B.name} /></>
               )}
