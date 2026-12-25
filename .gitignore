@@ -30,3 +30,6 @@ data/review_unseen.json
 data/unseenthumbs/
 data/review_unseen2.json
 data/review_lov.json
+data/inat_all.json
+data/inat_all_matches.json
+data/wiki_list.*

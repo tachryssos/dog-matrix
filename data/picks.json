@@ -4100,5 +4100,33 @@
   "license": "CC BY-SA 3.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Pitbull-Great_Dane_mix.jpg"
+ },
+ {
+  "key": "flickr-399831060",
+  "pair": "Beagle x Golden Retriever",
+  "file": "data/reviewthumbs/flickr-399831060.jpg",
+  "focus": [
+   0.42,
+   0.5,
+   1
+  ],
+  "artist": "Chris Jackson Photos",
+  "license": "CC BY-NC 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc/2.0/",
+  "source": "https://www.flickr.com/photos/22357212@N00/399831060/"
+ },
+ {
+  "key": "inat-580053484",
+  "pair": "Dachshund x Pit Bull",
+  "file": "data/reviewthumbs/inat-580053484.jpg",
+  "focus": [
+   0.6,
+   0.6,
+   1.35
+  ],
+  "artist": "sethatari",
+  "license": "CC BY-NC 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "source": "https://www.inaturalist.org/observations/320264323"
  }
 ]
