@@ -16,3 +16,4 @@ data/review_*.json
 data/*.log
 data/*.tmp
 data/openverse_phrase*.json
+data/openverse_border.json

@@ -7,6 +7,8 @@ C=[dict(c,ev="") for c in json.load(open("data/openverse_candidates.json"))]
 for i,x in json.load(open("data/openverse_phrases.json")).items():
     P={e[0] for e in x["ev"]}
     if len(P)==1: C.append(dict(x,id=i,pair=P.pop(),score=4.5,ev=x["ev"][0][1]))
+B={i for v in json.load(open('data/openverse_border.json')).values() for i in v} # really Border Collies
+C=[c for c in C if not(c['id'] in B and 'Collie' in c['pair'].split(' x '))]
 n={};K=[];ids=set();who=set()
 for c in sorted(C,key=lambda c:(c["pair"],-c["score"],-(c["width"] or 0))):
     k=(c["pair"],c["creator"],(c["title"] or "")[:12])

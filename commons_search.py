@@ -4,8 +4,8 @@ OUT="data/commons_search.json";O=json.load(open(OUT)) if os.path.exists(OUT) els
 S=json.load(open("data/shortlist.json"));t0=time.time()
 for b in S:
     if b in O["done"]: continue
-    if time.time()-t0>50: print("time cap");break
-    p=dict(action="query",format="json",formatversion=2,generator="search",gsrnamespace=6,gsrlimit=50,gsrsearch=f'"{ALIAS[b][0]}" (mix OR cross OR crossbreed OR hybrid OR mischling OR mixed) (dog OR puppy) filetype:bitmap',prop="imageinfo",iiprop="url|size|extmetadata",iiurlwidth=640,iiextmetadatafilter="LicenseShortName|LicenseUrl|Artist|ImageDescription")
+    if time.time()-t0>65: print("time cap");break
+    p=dict(action="query",format="json",formatversion=2,generator="search",gsrnamespace=6,gsrlimit=50,gsrsearch=f'"{ALIAS[b][0]}" (mix OR cross OR crossbreed OR hybrid OR mischling OR mixed OR croisé OR mestizo OR incrocio OR kruising OR blandras) (dog OR puppy) filetype:bitmap',prop="imageinfo",iiprop="url|size|extmetadata",iiurlwidth=640,iiextmetadatafilter="LicenseShortName|LicenseUrl|Artist|ImageDescription")
     try: d=json.load(urllib.request.urlopen(urllib.request.Request("https://commons.wikimedia.org/w/api.php?"+urllib.parse.urlencode(p),headers={"User-Agent":"breed-photo-catalogue/0.1"}),timeout=20))
     except urllib.error.HTTPError as e:
         w=int(e.headers.get("Retry-After") or 5);print(b,e.code,w)

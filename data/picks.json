@@ -658,20 +658,6 @@
   "source": "https://www.flickr.com/photos/32220411@N02/3013569630"
  },
  {
-  "key": "253d44f6-060f-479c-87df-ead955cf85df",
-  "pair": "Beagle x Pit Bull",
-  "file": "data/reviewthumbs/253d44f6-060f-479c-87df-ead955cf85df.jpg",
-  "focus": [
-   0.5,
-   0.4,
-   1
-  ],
-  "artist": "rawpixel",
-  "license": "CC0",
-  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-  "source": "https://www.rawpixel.com/image/6037181/photo-image-public-domain-plant-dog"
- },
- {
   "key": "ddb79de3-3ea6-4172-8dcd-f1abc6ec8f94",
   "pair": "Bedlington Terrier x Poodle",
   "file": "data/reviewthumbs/ddb79de3-3ea6-4172-8dcd-f1abc6ec8f94.jpg",
@@ -995,7 +981,7 @@
  },
  {
   "key": "c1158022-d18c-405b-8020-525a5e2b7fb9",
-  "pair": "Cocker Spaniel x Collie",
+  "pair": "Collie x Poodle",
   "file": "data/reviewthumbs/c1158022-d18c-405b-8020-525a5e2b7fb9.jpg",
   "focus": [
    0.5,
@@ -1036,20 +1022,6 @@
   "source": "https://www.flickr.com/photos/34014216@N02/4561782155"
  },
  {
-  "key": "08ebf08d-2b69-4ae2-8810-0fb5722c4423",
-  "pair": "Collie x Greyhound",
-  "file": "data/reviewthumbs/08ebf08d-2b69-4ae2-8810-0fb5722c4423.jpg",
-  "focus": [
-   0.5,
-   0.2,
-   1
-  ],
-  "artist": "Rachel Ford James",
-  "license": "CC BY-NC-SA 2.0",
-  "license_url": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
-  "source": "https://www.flickr.com/photos/17534006@N00/4452027132"
- },
- {
   "key": "cf3d511b-63b4-4f6a-9051-b439ca046c3e",
   "pair": "Collie x Irish Wolfhound",
   "file": "data/reviewthumbs/cf3d511b-63b4-4f6a-9051-b439ca046c3e.jpg",
@@ -1065,7 +1037,7 @@
  },
  {
   "key": "e74b6192-7397-47a7-94f7-311ea3a39302",
-  "pair": "Collie x Russell Terrier",
+  "pair": "Border Collie x Russell Terrier",
   "file": "data/reviewthumbs/e74b6192-7397-47a7-94f7-311ea3a39302.jpg",
   "focus": [
    0.3,
@@ -1905,7 +1877,7 @@
  },
  {
   "key": "7ed2ceb2-efe2-4203-bc58-6c641ea84b7c",
-  "pair": "Collie x Labrador Retriever",
+  "pair": "Border Collie x Labrador Retriever",
   "file": "data/reviewthumbs/7ed2ceb2-efe2-4203-bc58-6c641ea84b7c.jpg",
   "focus": [
    0.4,
@@ -1919,7 +1891,7 @@
  },
  {
   "key": "8cab8c8c-0cf5-4802-8826-2fb2068bca3e",
-  "pair": "Collie x Labrador Retriever",
+  "pair": "Border Collie x Labrador Retriever",
   "file": "data/reviewthumbs/8cab8c8c-0cf5-4802-8826-2fb2068bca3e.jpg",
   "focus": [
    0.6,
@@ -2882,5 +2854,89 @@
   "license": "CC BY-NC 2.0",
   "license_url": "https://creativecommons.org/licenses/by-nc/2.0/",
   "source": "https://www.flickr.com/photos/50946274@N02/5777771415"
+ },
+ {
+  "key": "04c3a1be-f0c5-4512-a59c-1ff198b43c2f",
+  "pair": "Australian Cattle Dog x Pembroke Welsh Corgi",
+  "file": "data/reviewthumbs/04c3a1be-f0c5-4512-a59c-1ff198b43c2f.jpg",
+  "focus": [
+   0.4,
+   0.4,
+   1
+  ],
+  "artist": "melfr99",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "source": "https://www.flickr.com/photos/33970504@N05/4244833128"
+ },
+ {
+  "key": "fd7155ab-5f93-4b0a-9113-fe7278cc329a",
+  "pair": "Australian Cattle Dog x Pembroke Welsh Corgi",
+  "file": "data/reviewthumbs/fd7155ab-5f93-4b0a-9113-fe7278cc329a.jpg",
+  "focus": [
+   0.4,
+   0.5,
+   1
+  ],
+  "artist": "KayVee.INC",
+  "license": "CC BY-NC-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+  "source": "https://www.flickr.com/photos/25678284@N03/4186971114"
+ },
+ {
+  "key": "df2910ff-fcc0-4401-8e3f-01056485bf6d",
+  "pair": "Australian Cattle Dog x Siberian Husky",
+  "file": "data/reviewthumbs/df2910ff-fcc0-4401-8e3f-01056485bf6d.jpg",
+  "focus": [
+   0.5,
+   0.2,
+   1
+  ],
+  "artist": "KayVee.INC",
+  "license": "CC BY-NC-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+  "source": "https://www.flickr.com/photos/25678284@N03/4181850349"
+ },
+ {
+  "key": "d0b9380b-57ff-4c44-9cfe-58b24a6bab4e",
+  "pair": "Australian Cattle Dog x Staffordshire Bull Terrier",
+  "file": "data/reviewthumbs/d0b9380b-57ff-4c44-9cfe-58b24a6bab4e.jpg",
+  "focus": [
+   0.5,
+   0.5,
+   1
+  ],
+  "artist": "LJ Mears",
+  "license": "CC BY-NC-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+  "source": "https://www.flickr.com/photos/41266458@N08/6063469065"
+ },
+ {
+  "key": "734f6b5d-3ed7-4f26-ab54-3b9e1d6260ca",
+  "pair": "Australian Shepherd x Chinese Shar-Pei",
+  "file": "data/reviewthumbs/734f6b5d-3ed7-4f26-ab54-3b9e1d6260ca.jpg",
+  "focus": [
+   0.6,
+   0.5,
+   1
+  ],
+  "artist": "suchastrangeworld",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/46100479@N07/4233058926"
+ },
+ {
+  "key": "de704d84-1438-49c0-9964-798c9f6cc791",
+  "pair": "Australian Shepherd x Golden Retriever",
+  "file": "data/reviewthumbs/de704d84-1438-49c0-9964-798c9f6cc791.jpg",
+  "focus": [
+   0.4,
+   0.5,
+   1
+  ],
+  "artist": "MuttyPitbull",
+  "license": "CC BY-NC 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc/2.0/",
+  "source": "https://www.flickr.com/photos/78649802@N03/7252373832"
  }
 ]
