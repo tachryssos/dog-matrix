@@ -3988,5 +3988,117 @@
   "license": "CC BY 2.0",
   "license_url": "https://creativecommons.org/licenses/by/2.0/",
   "source": "https://www.flickr.com/photos/25287507@N02/15070672038"
+ },
+ {
+  "key": "inat-35666411",
+  "pair": "Bichon Frise x Yorkshire Terrier",
+  "file": "data/reviewthumbs/inat-35666411.jpg",
+  "focus": [
+   0.5,
+   0.35,
+   1.1
+  ],
+  "artist": "candraaajoy",
+  "license": "CC BY-NC 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "source": "https://www.inaturalist.org/observations/23006797"
+ },
+ {
+  "key": "inat-683649676",
+  "pair": "Dachshund x Golden Retriever",
+  "file": "data/reviewthumbs/inat-683649676.jpg",
+  "focus": [
+   0.5,
+   0.5,
+   1.1
+  ],
+  "artist": "mitsueokura",
+  "license": "CC BY-NC 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "source": "https://www.inaturalist.org/observations/374052377"
+ },
+ {
+  "key": "flickr-4020647432",
+  "pair": "Papillon x Yorkshire Terrier",
+  "file": "data/reviewthumbs/flickr-4020647432.jpg",
+  "focus": [
+   0.55,
+   0.6,
+   1.2
+  ],
+  "artist": "abernmf1",
+  "license": "CC BY-NC 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc/2.0/",
+  "source": "https://www.flickr.com/photos/39007089@N07/4020647432/"
+ },
+ {
+  "key": "flickr-3615297732",
+  "pair": "Doberman Pinscher x Pit Bull",
+  "file": "data/reviewthumbs/flickr-3615297732.jpg",
+  "focus": [
+   0.8,
+   0.6,
+   1.9
+  ],
+  "artist": "Tony Alter",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/78428166@N00/3615297732"
+ },
+ {
+  "key": "flickr-3148098816",
+  "pair": "Pit Bull x Rhodesian Ridgeback",
+  "file": "data/reviewthumbs/flickr-3148098816.jpg",
+  "focus": [
+   0.5,
+   0,
+   2.5
+  ],
+  "artist": "LollypopFarm",
+  "license": "CC BY-NC-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+  "source": "https://www.flickr.com/photos/21889861@N04/3148098816/"
+ },
+ {
+  "key": "commons:Shar Pei × American Staffordshire Terrier dog in Parc naturel régional des Ardennes (DSC05738).jpg",
+  "pair": "Chinese Shar-Pei x Pit Bull",
+  "file": "data/unseenthumbs/0.jpg",
+  "focus": [
+   0.45,
+   0.4,
+   1.1
+  ],
+  "artist": "Trougnouf (Benoit Brummer)",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Shar_Pei_%C3%97_American_Staffordshire_Terrier_dog_in_Parc_naturel_r%C3%A9gional_des_Ardennes_(DSC05738).jpg"
+ },
+ {
+  "key": "commons:Shar Pei × American Staffordshire Terrier dog in Parc naturel régional des Ardennes (DSC05743).jpg",
+  "pair": "Chinese Shar-Pei x Pit Bull",
+  "file": "data/unseenthumbs/3.jpg",
+  "focus": [
+   0.55,
+   0.4,
+   1.1
+  ],
+  "artist": "Trougnouf (Benoit Brummer)",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Shar_Pei_%C3%97_American_Staffordshire_Terrier_dog_in_Parc_naturel_r%C3%A9gional_des_Ardennes_(DSC05743).jpg"
+ },
+ {
+  "key": "commons:Pitbull-Great Dane mix.jpg",
+  "pair": "Great Dane x Pit Bull",
+  "file": "data/unseenthumbs/6.jpg",
+  "focus": [
+   0.5,
+   0.45,
+   1
+  ],
+  "artist": "Iw2es333",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Pitbull-Great_Dane_mix.jpg"
  }
 ]

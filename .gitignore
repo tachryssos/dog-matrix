@@ -20,3 +20,13 @@ data/openverse_border.json
 data/yfcc*
 data/inat_raw.json
 __pycache__/
+data/inat_done.json
+data/openimages_matches.json
+data/commons_unseen.json
+data/yfcc_loose.json
+data/yfcc_full_loose.json
+data/yfcc_extra.json
+data/review_unseen.json
+data/unseenthumbs/
+data/review_unseen2.json
+data/review_lov.json

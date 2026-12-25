@@ -25,8 +25,8 @@ def ask(q,pair,ev):
         try: d=json.load(urllib.request.urlopen(urllib.request.Request("https://api.openverse.org/v1/images/?"+urllib.parse.urlencode(dict(q=q,license_type="modification",page_size=50,mature="false")),headers=H),timeout=30))
         except urllib.error.HTTPError as e:
             if e.code==429:
-                w=int(e.headers.get("Retry-After") or 60)
-                if w>120: stop[0]="daily limit";return None
+                m=__import__("re").search(rb"available in (\d+)",e.read());w=int(e.headers.get("Retry-After") or (m and m.group(1)) or 60)
+                if w>120: stop[0]=f"daily limit, {w}s left";return None
                 with L: nxt[0]=time.time()+w+1
                 continue
             if e.code<500: print(q,e.code,flush=True);return 0

@@ -12,4 +12,4 @@ for i,x in D.items():
         K.append(dict(id=len(K),pair=" x ".join(sorted(pair)),thumb=ph["url"],desc=x["desc"][:400],ov=dict(id=f"inat-{ph['id']}",creator=x["who"],license=ph["lic"].replace("cc-",""),license_version="4.0" if ph["lic"]!="cc0" else "",license_url="https://creativecommons.org/publicdomain/zero/1.0/" if ph["lic"]=="cc0" else f"https://creativecommons.org/licenses/{ph['lic'][3:]}/4.0/",foreign_landing_url=x["uri"],url=ph["url"])))
 json.dump(K,open("data/review_i.json","w"),indent=1,ensure_ascii=False)
 for r in K: print(r["id"],r["pair"],"|",r["desc"][:260].replace("\n"," "))
-sheets(K,"i",50)
+sheets(K,"i",90)
