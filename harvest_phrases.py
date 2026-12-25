@@ -10,6 +10,9 @@ SKIP={"boxer dog","newfoundland dog","papillon dog","aussie","daschund","acd","w
 names=lambda b:([a for a in ALIAS[b] if a not in SKIP] or ALIAS[b])[:3]
 S=json.load(open("data/shortlist.json"));g=json.load(open("web/data/grid.json"));N=[b["name"] for b in g["breeds"]]
 have={" x ".join(sorted((N[r],N[q]))) for r,q,_ in g["cells"]}|{p["pair"] for p in json.load(open("data/picks.json"))}|{r["pair"] for r in json.load(open("data/mix_candidates.json"))}
+# pairs an earlier search already showed to have no photo mentioning both names
+for q,c in json.load(open("data/openverse_queries2.json")).items():
+    if c==0: log.setdefault(q,0)
 T0=time.time();CAP=float(sys.argv[1]) if len(sys.argv)>1 else 50
 H={"Authorization":"Bearer "+token(),"User-Agent":"dog-mix-grid/0.1"};L=threading.Lock();nxt=[0.0];stop=[None]
 def ask(q,pair,ev):
@@ -35,7 +38,7 @@ def ask(q,pair,ev):
                 for r in d["results"]:
                     x=raw.setdefault(r["id"],{k:r.get(k) for k in("id","title","creator","license","license_version","license_url","foreign_landing_url","url","thumbnail","width","height","source")}|{"tags":[t["name"] for t in r.get("tags") or []],"ev":[]})
                     x["ev"].append([pair,q])
-            if len(log)%100==0: save()
+            if len(log)%25==0: save()
         return d["result_count"]
 def save():
     for p,d in((OUT,raw),(LOG,log)): json.dump(d,open(p+".tmp","w"),ensure_ascii=False);os.replace(p+".tmp",p)
@@ -44,9 +47,12 @@ def pair(ab):
     for x in names(a):
         for y in names(b):
             if not ask(f"{x} {y}",p,False): continue
+            mix,cross=ask(f"{x} {y} mix",p,False),ask(f"{x} {y} cross",p,False) # skip phrases that can't match
             for m,n in((x,y),(y,x)):
-                for f in(f'"{m} {n} mix"',f'"{m} x {n}"',f'"{m} cross {n}"',f'"{m} {n} cross"',f'"{m} mix {n}"',f'"{m} and {n} mix"'): ask(f,p,True)
+                F=[f'"{m} x {n}"']+([f'"{m} {n} mix"',f'"{m} and {n} mix"'] if mix else [])+([f'"{m} cross {n}"',f'"{m} {n} cross"'] if cross else [])
+                for f in F: ask(f,p,True)
 todo=[c for c in itertools.combinations(S,2) if " x ".join(sorted(c)) not in have]
+inside=set(N);todo.sort(key=lambda c:not set(c)<=inside) # breeds on the site first
 if len(sys.argv)>2: todo=[c for c in todo if set(c)&set(sys.argv[2].split("|"))]
 with ThreadPoolExecutor(6) as ex: list(ex.map(pair,todo))
 save();E={}
