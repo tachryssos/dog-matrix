@@ -1,7 +1,7 @@
 """Scan the full public 100M-record Flickr archive database (65 GB) as a stream; keep only records naming a breed and a mix word. Resumable."""
 import json,os,re,threading,time,urllib.request,queue
 from yfcc_stems import STEMS
-U="https://multimedia-commons.s3-us-west-2.amazonaws.com/tools/etc/yfcc100m_dataset.sql";SZ=65644027904;C=256<<20
+U="https://multimedia-commons.s3-us-west-2.amazonaws.com/tools/etc/yfcc100m_dataset.sql";SZ=65644027904;C=32<<20
 os.makedirs("data/yfcc_full",exist_ok=True);PG=b"http://www.flickr.com/photos/"
 MIX=re.compile(rb"mix|cross|half|part[+-]|hybrid|oodle|poo|\+x\+|puggle|chiweenie|%2f")
 todo=[i for i in range(SZ//C+1) if not os.path.exists(f"data/yfcc_full/{i}.bin")];Q=queue.Queue();[Q.put(i) for i in todo]
@@ -29,7 +29,7 @@ def work():
                 with L: got[0]+=1;kept[0]+=len(R)
                 break
             except Exception as e: print("retry",i,str(e)[:70],flush=True);time.sleep(min(60,5*(k+1)))
-W=[threading.Thread(target=work) for _ in range(4)];[w.start() for w in W]
+W=[threading.Thread(target=work) for _ in range(20)];[w.start() for w in W]
 while any(w.is_alive() for w in W):
     time.sleep(30);print(f"{len(todo)-got[0]} chunks left of {SZ//C+1}; {got[0]*C/1e6/(time.time()-T0):.0f} MB/s; kept {kept[0]}",flush=True)
 print("full scan done",all(os.path.exists(f"data/yfcc_full/{i}.bin") for i in range(SZ//C+1)))
