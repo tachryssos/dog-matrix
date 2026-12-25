@@ -17,3 +17,6 @@ data/*.log
 data/*.tmp
 data/openverse_phrase*.json
 data/openverse_border.json
+data/yfcc*
+data/inat_raw.json
+__pycache__/

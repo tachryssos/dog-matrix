@@ -3050,5 +3050,593 @@
   "license": "CC BY-NC-SA 2.0",
   "license_url": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
   "source": "https://www.flickr.com/photos/82568321@N00/7288698740"
+ },
+ {
+  "key": "inat-458270313",
+  "pair": "Beagle x Whippet",
+  "file": "data/reviewthumbs/inat-458270313.jpg",
+  "focus": [
+   0.5,
+   0.3,
+   1
+  ],
+  "artist": "Kyle M.",
+  "license": "CC BY-NC 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "source": "https://www.inaturalist.org/observations/255690305"
+ },
+ {
+  "key": "inat-434570340",
+  "pair": "Cocker Spaniel x Dachshund",
+  "file": "data/reviewthumbs/inat-434570340.jpg",
+  "focus": [
+   0.65,
+   0.45,
+   1.6
+  ],
+  "artist": "dyl",
+  "license": "CC BY-NC 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "source": "https://www.inaturalist.org/observations/243690308"
+ },
+ {
+  "key": "inat-434570341",
+  "pair": "Cocker Spaniel x Dachshund",
+  "file": "data/reviewthumbs/inat-434570341.jpg",
+  "focus": [
+   0.65,
+   0.6,
+   1.6
+  ],
+  "artist": "dyl",
+  "license": "CC BY-NC 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "source": "https://www.inaturalist.org/observations/243690308"
+ },
+ {
+  "key": "inat-189547534",
+  "pair": "Pembroke Welsh Corgi x Shetland Sheepdog",
+  "file": "data/reviewthumbs/inat-189547534.jpg",
+  "focus": [
+   0.5,
+   0.5,
+   1
+  ],
+  "artist": "Christine Ambrose",
+  "license": "CC BY-NC 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "source": "https://www.inaturalist.org/observations/112224580"
+ },
+ {
+  "key": "inat-158229866",
+  "pair": "Pomeranian x Shih Tzu",
+  "file": "data/reviewthumbs/inat-158229866.jpg",
+  "focus": [
+   0.4,
+   0.4,
+   1.8
+  ],
+  "artist": "Alexander",
+  "license": "CC BY-NC 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "source": "https://www.inaturalist.org/observations/95321245"
+ },
+ {
+  "key": "inat-109482059",
+  "pair": "French Bulldog x Pit Bull",
+  "file": "data/reviewthumbs/inat-109482059.jpg",
+  "focus": [
+   0.4,
+   0.5,
+   1
+  ],
+  "artist": "josephlee4school",
+  "license": "CC BY-NC 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "source": "https://www.inaturalist.org/observations/67717439"
+ },
+ {
+  "key": "inat-99823229",
+  "pair": "Border Collie x English Springer Spaniel",
+  "file": "data/reviewthumbs/inat-99823229.jpg",
+  "focus": [
+   0.5,
+   0.4,
+   1
+  ],
+  "artist": "katiegordon",
+  "license": "CC BY-NC 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "source": "https://www.inaturalist.org/observations/62313216"
+ },
+ {
+  "key": "inat-95086941",
+  "pair": "Pit Bull x Pug",
+  "file": "data/reviewthumbs/inat-95086941.jpg",
+  "focus": [
+   0.5,
+   0.15,
+   1
+  ],
+  "artist": "laciedenny",
+  "license": "CC BY-NC 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "source": "https://www.inaturalist.org/observations/59507700"
+ },
+ {
+  "key": "inat-80160921",
+  "pair": "Boxer x Pointer",
+  "file": "data/reviewthumbs/inat-80160921.jpg",
+  "focus": [
+   0.5,
+   0.4,
+   1
+  ],
+  "artist": "ericworth",
+  "license": "CC BY-NC 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "source": "https://www.inaturalist.org/observations/50485268"
+ },
+ {
+  "key": "inat-54985720",
+  "pair": "Mastiff x Pit Bull",
+  "file": "data/reviewthumbs/inat-54985720.jpg",
+  "focus": [
+   0.5,
+   0.6,
+   1
+  ],
+  "artist": "bigjuice",
+  "license": "CC BY-NC 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "source": "https://www.inaturalist.org/observations/34899170"
+ },
+ {
+  "key": "inat-21607818",
+  "pair": "Beagle x Pekingese",
+  "file": "data/reviewthumbs/inat-21607818.jpg",
+  "focus": [
+   0.5,
+   0.45,
+   1
+  ],
+  "artist": "Paula Ventura",
+  "license": "CC BY-NC 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "source": "https://www.inaturalist.org/observations/14513198"
+ },
+ {
+  "key": "inat-21581751",
+  "pair": "Bichon Frise x Pomeranian",
+  "file": "data/reviewthumbs/inat-21581751.jpg",
+  "focus": [
+   0.5,
+   0.6,
+   1
+  ],
+  "artist": "laurenhenry23",
+  "license": "CC BY-NC 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "source": "https://www.inaturalist.org/observations/14499470"
+ },
+ {
+  "key": "inat-5711162",
+  "pair": "Chihuahua x German Shepherd Dog",
+  "file": "data/reviewthumbs/inat-5711162.jpg",
+  "focus": [
+   0.5,
+   0.4,
+   1
+  ],
+  "artist": "bookworm91",
+  "license": "CC BY-NC 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "source": "http://www.inaturalist.org/observations/4723440"
+ },
+ {
+  "key": "inat-4813199",
+  "pair": "English Springer Spaniel x Poodle",
+  "file": "data/reviewthumbs/inat-4813199.jpg",
+  "focus": [
+   0.55,
+   0.5,
+   1
+  ],
+  "artist": "danet_planet",
+  "license": "CC BY-NC 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "source": "http://naturewatch.org.nz/observations/4062078"
+ },
+ {
+  "key": "flickr-2924241169",
+  "pair": "Akita x Border Collie",
+  "file": "data/reviewthumbs/flickr-2924241169.jpg",
+  "focus": [
+   0.5,
+   0.3,
+   1
+  ],
+  "artist": "puck90",
+  "license": "CC BY-NC-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+  "source": "https://www.flickr.com/photos/78691639@N00/2924241169/"
+ },
+ {
+  "key": "flickr-9154607641",
+  "pair": "Australian Shepherd x Collie",
+  "file": "data/reviewthumbs/flickr-9154607641.jpg",
+  "focus": [
+   0.55,
+   0.5,
+   1
+  ],
+  "artist": "bullcitydogs",
+  "license": "CC BY-NC-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+  "source": "https://www.flickr.com/photos/27369307@N07/9154607641/"
+ },
+ {
+  "key": "flickr-9154649715",
+  "pair": "Australian Shepherd x Collie",
+  "file": "data/reviewthumbs/flickr-9154649715.jpg",
+  "focus": [
+   0.6,
+   0.5,
+   1
+  ],
+  "artist": "bullcitydogs",
+  "license": "CC BY-NC-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+  "source": "https://www.flickr.com/photos/27369307@N07/9154649715/"
+ },
+ {
+  "key": "flickr-173974957",
+  "pair": "Border Collie x Chow Chow",
+  "file": "data/reviewthumbs/flickr-173974957.jpg",
+  "focus": [
+   0.5,
+   0.3,
+   1
+  ],
+  "artist": "vår resa",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "source": "https://www.flickr.com/photos/61494616@N00/173974957/"
+ },
+ {
+  "key": "flickr-173975026",
+  "pair": "Border Collie x Chow Chow",
+  "file": "data/reviewthumbs/flickr-173975026.jpg",
+  "focus": [
+   0.5,
+   0.2,
+   1
+  ],
+  "artist": "vår resa",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "source": "https://www.flickr.com/photos/61494616@N00/173975026/"
+ },
+ {
+  "key": "flickr-3007983659",
+  "pair": "Border Collie x Collie",
+  "file": "data/reviewthumbs/flickr-3007983659.jpg",
+  "focus": [
+   0.5,
+   0.45,
+   1.35
+  ],
+  "artist": "Travels with a dog and a Camera :)",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/32019135@N03/3007983659/"
+ },
+ {
+  "key": "flickr-5752918983",
+  "pair": "Border Collie x Collie",
+  "file": "data/reviewthumbs/flickr-5752918983.jpg",
+  "focus": [
+   0.45,
+   0.85,
+   1.9
+  ],
+  "artist": "Sarah Elizabeth Altendorf",
+  "license": "CC BY-NC 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc/2.0/",
+  "source": "https://www.flickr.com/photos/46732441@N06/5752918983/"
+ },
+ {
+  "key": "flickr-2699856014",
+  "pair": "Border Collie x Papillon",
+  "file": "data/reviewthumbs/flickr-2699856014.jpg",
+  "focus": [
+   0.45,
+   0.6,
+   1.2
+  ],
+  "artist": "sleepyneko",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "source": "https://www.flickr.com/photos/15244081@N00/2699856014/"
+ },
+ {
+  "key": "flickr-4734860010",
+  "pair": "Cavalier King Charles Spaniel x Dachshund",
+  "file": "data/reviewthumbs/flickr-4734860010.jpg",
+  "focus": [
+   0.5,
+   0.5,
+   1
+  ],
+  "artist": "Debbi Long",
+  "license": "CC BY-NC-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+  "source": "https://www.flickr.com/photos/33210473@N05/4734860010/"
+ },
+ {
+  "key": "flickr-8556590368",
+  "pair": "Chinese Shar-Pei x Rottweiler",
+  "file": "data/reviewthumbs/flickr-8556590368.jpg",
+  "focus": [
+   0.6,
+   0.5,
+   1
+  ],
+  "artist": "sleepyneko",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "source": "https://www.flickr.com/photos/15244081@N00/8556590368/"
+ },
+ {
+  "key": "flickr-3273456968",
+  "pair": "Chow Chow x Collie",
+  "file": "data/reviewthumbs/flickr-3273456968.jpg",
+  "focus": [
+   0.5,
+   0.5,
+   1
+  ],
+  "artist": "bullcitydogs",
+  "license": "CC BY-NC-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+  "source": "https://www.flickr.com/photos/27369307@N07/3273456968/"
+ },
+ {
+  "key": "flickr-4347512803",
+  "pair": "Chow Chow x Collie",
+  "file": "data/reviewthumbs/flickr-4347512803.jpg",
+  "focus": [
+   0.5,
+   0.5,
+   1.5
+  ],
+  "artist": "bullcitydogs",
+  "license": "CC BY-NC-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+  "source": "https://www.flickr.com/photos/27369307@N07/4347512803/"
+ },
+ {
+  "key": "flickr-10009680713",
+  "pair": "Cocker Spaniel x Great Dane",
+  "file": "data/reviewthumbs/flickr-10009680713.jpg",
+  "focus": [
+   0.5,
+   0.5,
+   1
+  ],
+  "artist": "clarkrickman",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/103735015@N06/10009680713/"
+ },
+ {
+  "key": "flickr-902438216",
+  "pair": "Cocker Spaniel x Yorkshire Terrier",
+  "file": "data/reviewthumbs/flickr-902438216.jpg",
+  "focus": [
+   0.5,
+   0.25,
+   1
+  ],
+  "artist": "sally9258",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/8800743@N02/902438216/"
+ },
+ {
+  "key": "flickr-3439950993",
+  "pair": "Collie x Labrador Retriever",
+  "file": "data/reviewthumbs/flickr-3439950993.jpg",
+  "focus": [
+   0.5,
+   0.5,
+   1
+  ],
+  "artist": "bullcitydogs",
+  "license": "CC BY-NC-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+  "source": "https://www.flickr.com/photos/27369307@N07/3439950993/"
+ },
+ {
+  "key": "flickr-3526579019",
+  "pair": "Collie x Labrador Retriever",
+  "file": "data/reviewthumbs/flickr-3526579019.jpg",
+  "focus": [
+   0.5,
+   0.5,
+   1
+  ],
+  "artist": "bullcitydogs",
+  "license": "CC BY-NC-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+  "source": "https://www.flickr.com/photos/27369307@N07/3526579019/"
+ },
+ {
+  "key": "flickr-3805138533",
+  "pair": "Collie x Pembroke Welsh Corgi",
+  "file": "data/reviewthumbs/flickr-3805138533.jpg",
+  "focus": [
+   0.32,
+   0.75,
+   2.2
+  ],
+  "artist": "JessopSmythe",
+  "license": "CC BY-NC-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+  "source": "https://www.flickr.com/photos/22335126@N05/3805138533/"
+ },
+ {
+  "key": "flickr-10505255166",
+  "pair": "German Shepherd Dog x Pug",
+  "file": "data/reviewthumbs/flickr-10505255166.jpg",
+  "focus": [
+   0.5,
+   0.5,
+   1
+  ],
+  "artist": "Tobyotter",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/78428166@N00/10505255166/"
+ },
+ {
+  "key": "flickr-516256628",
+  "pair": "Greyhound x Pit Bull",
+  "file": "data/reviewthumbs/flickr-516256628.jpg",
+  "focus": [
+   0.5,
+   0.3,
+   1
+  ],
+  "artist": "Cherie Priest",
+  "license": "CC BY-NC-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+  "source": "https://www.flickr.com/photos/89018094@N00/516256628/"
+ },
+ {
+  "key": "flickr-6341443327",
+  "pair": "Greyhound x Pit Bull",
+  "file": "data/reviewthumbs/flickr-6341443327.jpg",
+  "focus": [
+   0.5,
+   0.4,
+   1
+  ],
+  "artist": "dj venus",
+  "license": "CC BY-NC 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc/2.0/",
+  "source": "https://www.flickr.com/photos/33658269@N00/6341443327/"
+ },
+ {
+  "key": "flickr-2369622353",
+  "pair": "Labrador Retriever x Shetland Sheepdog",
+  "file": "data/reviewthumbs/flickr-2369622353.jpg",
+  "focus": [
+   0.5,
+   0.5,
+   1
+  ],
+  "artist": "pmarkham",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "source": "https://www.flickr.com/photos/9197427@N06/2369622353/"
+ },
+ {
+  "key": "flickr-3015124592",
+  "pair": "Labrador Retriever x Shetland Sheepdog",
+  "file": "data/reviewthumbs/flickr-3015124592.jpg",
+  "focus": [
+   0.45,
+   0.5,
+   1
+  ],
+  "artist": "pmarkham",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "source": "https://www.flickr.com/photos/9197427@N06/3015124592/"
+ },
+ {
+  "key": "flickr-6971522454",
+  "pair": "Labrador Retriever x Whippet",
+  "file": "data/reviewthumbs/flickr-6971522454.jpg",
+  "focus": [
+   0.5,
+   0.5,
+   1
+  ],
+  "artist": "bullcitydogs",
+  "license": "CC BY-NC-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+  "source": "https://www.flickr.com/photos/27369307@N07/6971522454/"
+ },
+ {
+  "key": "flickr-8611279151",
+  "pair": "Labrador Retriever x Whippet",
+  "file": "data/reviewthumbs/flickr-8611279151.jpg",
+  "focus": [
+   0.4,
+   0.5,
+   1
+  ],
+  "artist": "bullcitydogs",
+  "license": "CC BY-NC-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+  "source": "https://www.flickr.com/photos/27369307@N07/8611279151/"
+ },
+ {
+  "key": "flickr-62391952",
+  "pair": "Pembroke Welsh Corgi x Rottweiler",
+  "file": "data/reviewthumbs/flickr-62391952.jpg",
+  "focus": [
+   0.4,
+   0.5,
+   1
+  ],
+  "artist": "agunn",
+  "license": "CC BY-NC-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+  "source": "https://www.flickr.com/photos/93048177@N00/62391952/"
+ },
+ {
+  "key": "flickr-175089381",
+  "pair": "Pit Bull x Pointer",
+  "file": "data/reviewthumbs/flickr-175089381.jpg",
+  "focus": [
+   0.35,
+   0.5,
+   1.2
+  ],
+  "artist": "pellis",
+  "license": "CC BY-NC-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+  "source": "https://www.flickr.com/photos/65606817@N00/175089381/"
+ },
+ {
+  "key": "flickr-5474324327",
+  "pair": "Pug x Staffordshire Bull Terrier",
+  "file": "data/reviewthumbs/flickr-5474324327.jpg",
+  "focus": [
+   0.5,
+   0.4,
+   1
+  ],
+  "artist": "Naomi Reynolds Photography",
+  "license": "CC BY-NC-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+  "source": "https://www.flickr.com/photos/47642109@N04/5474324327/"
+ },
+ {
+  "key": "flickr-5474920172",
+  "pair": "Pug x Staffordshire Bull Terrier",
+  "file": "data/reviewthumbs/flickr-5474920172.jpg",
+  "focus": [
+   0.6,
+   0.6,
+   1.2
+  ],
+  "artist": "Naomi Reynolds Photography",
+  "license": "CC BY-NC-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+  "source": "https://www.flickr.com/photos/47642109@N04/5474920172/"
  }
 ]
