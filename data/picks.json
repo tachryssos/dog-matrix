@@ -4408,5 +4408,97 @@
    ],
    "guess": true
   }
+ },
+ {
+  "key": "7901569c-a122-45ae-9f9c-509d866e3051",
+  "pair": "Rhodesian Ridgeback x Siberian Husky",
+  "file": "data/reviewthumbs/7901569c-a122-45ae-9f9c-509d866e3051.jpg",
+  "focus": [
+   0.45,
+   0.3,
+   1
+  ],
+  "artist": "igKnition.",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "source": "https://www.flickr.com/photos/59679261@N00/173543559"
+ },
+ {
+  "key": "bf972177-be0c-4b0f-9171-2eca65b6128d",
+  "pair": "Rhodesian Ridgeback x Siberian Husky",
+  "file": "data/reviewthumbs/bf972177-be0c-4b0f-9171-2eca65b6128d.jpg",
+  "focus": [
+   0.5,
+   0.5,
+   1
+  ],
+  "artist": "igKnition.",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "source": "https://www.flickr.com/photos/59679261@N00/173543544"
+ },
+ {
+  "key": "1dfa76cf-234f-4da8-8cc4-a0437c35871d",
+  "pair": "Pug x Shih Tzu",
+  "file": "data/reviewthumbs/1dfa76cf-234f-4da8-8cc4-a0437c35871d.jpg",
+  "focus": [
+   0.45,
+   0.1,
+   1.1
+  ],
+  "artist": "AlyssssylA",
+  "license": "CC BY-NC-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+  "source": "https://www.flickr.com/photos/7389807@N06/4151411718"
+ },
+ {
+  "key": "1c187518-a5f9-4c2d-bb93-4d1a9440ccdb",
+  "pair": "Bichon Frise x Pekingese",
+  "file": "data/reviewthumbs/1c187518-a5f9-4c2d-bb93-4d1a9440ccdb.jpg",
+  "focus": [
+   0.4,
+   0.17,
+   1.4
+  ],
+  "artist": "LollypopFarm",
+  "license": "CC BY-NC-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+  "source": "https://www.flickr.com/photos/21889861@N04/6192632142"
+ },
+ {
+  "key": "c7e83d6a-2909-44dd-8279-6afb91778c59",
+  "pair": "German Shepherd Dog x Mastiff",
+  "file": "data/reviewthumbs/c7e83d6a-2909-44dd-8279-6afb91778c59.jpg",
+  "focus": [
+   0.8,
+   0,
+   1.2
+  ],
+  "artist": "avinashbhat",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "source": "https://www.flickr.com/photos/68177867@N00/5325387791",
+  "note": {
+   "also": [],
+   "guess": true
+  }
+ },
+ {
+  "key": "0982c211-30aa-4d0e-a700-fdc624678731",
+  "pair": "Dachshund x Whippet",
+  "file": "data/reviewthumbs/0982c211-30aa-4d0e-a700-fdc624678731.jpg",
+  "focus": [
+   0.46,
+   0,
+   1.5
+  ],
+  "artist": "vanessa hilliard",
+  "license": "CC BY-NC 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc/2.0/",
+  "source": "https://www.flickr.com/photos/8328941@N06/5206193631",
+  "note": {
+   "also": [],
+   "guess": true
+  }
  }
 ]
