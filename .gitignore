@@ -34,3 +34,6 @@ data/inat_all.json
 data/inat_all_matches.json
 data/wiki_list.*
 data/wide*.json
+data/openverse_raw3.json
+data/openverse_queries3.json
+data/wide.err

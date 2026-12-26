@@ -1,5 +1,5 @@
 """Wider net, as the owner asked: mixes with a third breed, and 'probably' mixes. Breeds must be listed together as one dog's mix. Every hit is viewed before use."""
-import csv,glob,html,json,re,urllib.parse
+import csv,glob,html,json,os,re,urllib.parse
 from multiprocessing import Pool
 from match_yfcc import N,rows
 NM=[b["name"] for b in json.load(open("web/data/grid.json"))["breeds"]];S=set(NM)
@@ -64,7 +64,8 @@ if __name__=="__main__":
         h=wide(x["desc"]+" . "+" , ".join(x["tags"])+" . "+x["comments"])
         if h:
             for ph in x["photos"][:3]: K.append(dict(breeds=h[0],guess=h[1],ev=" ".join(h[2].split()),title="",id=f"inat-{ph['id']}",creator=x["who"],license_url="https://creativecommons.org/publicdomain/zero/1.0/" if ph["lic"]=="cc0" else f"https://creativecommons.org/licenses/{ph['lic'][3:]}/4.0/",page=x["uri"],img=ph["url"]))
-    for f in ("data/openverse_raw.json","data/openverse_raw2.json","data/openverse_phrases.json"):
+    for f in ("data/openverse_raw.json","data/openverse_raw2.json","data/openverse_raw3.json","data/openverse_phrases.json"):
+        if not os.path.exists(f): print('not there yet:',f);continue
         d=json.load(open(f))
         for i,r in d.items():
             if not isinstance(r,dict) or "nd" in (r.get("license") or ""): continue

@@ -4351,5 +4351,62 @@
   "license": "CC BY-SA 2.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
   "source": "https://www.flickr.com/photos/7714612@N04/10047756344"
+ },
+ {
+  "key": "flickr-5849258461",
+  "pair": "Border Collie x Boxer",
+  "file": "data/reviewthumbs/flickr-5849258461.jpg",
+  "focus": [
+   0.9,
+   0.6,
+   1.9
+  ],
+  "artist": "Piddleville",
+  "license": "CC BY-SA 2.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/2.0/",
+  "source": "http://www.flickr.com/photos/82774025@N00/5849258461/"
+ },
+ {
+  "key": "commons:Mongrel.jpg",
+  "pair": "Chow Chow x Mastiff",
+  "file": "data/reviewthumbs/commons_Mongrel_jpg.jpg",
+  "focus": [
+   0.1,
+   0.1,
+   1.2
+  ],
+  "artist": "Asarelah",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Mongrel.jpg",
+  "note": {
+   "also": [
+    "Labrador Retriever",
+    "Australian Cattle Dog",
+    "Pembroke Welsh Corgi",
+    "Pit Bull"
+   ],
+   "guess": false
+  }
+ },
+ {
+  "key": "a698aa2a-6566-4b92-9e65-27c0d8299907",
+  "pair": "Chow Chow x Newfoundland",
+  "file": "data/reviewthumbs/a698aa2a-6566-4b92-9e65-27c0d8299907.jpg",
+  "focus": [
+   0.93,
+   1,
+   1.2
+  ],
+  "artist": "Teresa Trimm",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "source": "https://www.flickr.com/photos/7714612@N04/9574081066",
+  "note": {
+   "also": [
+    "Labrador Retriever"
+   ],
+   "guess": true
+  }
  }
 ]
